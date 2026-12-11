@@ -61,17 +61,6 @@ flowchart LR
 | 2. Baselines | `evaluation/baselines/`, `evaluation/evaluate.py` | `evaluation/baselines/summary.json`, `results/` |
 | 3. Fine-tuning | `evaluation/finetune/` | `results/finetune/` |
 
-## Team and contributions
-
-| Member | Contributions |
-|---|---|
-| **Antonio Pascarella** | Baseline evaluation (`evaluation/baselines/`): BM25, BGE-small and pretrained Jina v2 on the repository-disjoint split, token-length analysis and the baseline report. Fine-tuning stage (`evaluation/finetune/`): contrastive training of Jina v2 with BM25 hard negatives, top-layer vs full fine-tuning, automatic sequence-length fallback to fit long specs on a 16 GB GPU, per-repository model selection, nDCG@10 and per-repo metrics, final merged train/val/test split with leakage checks, Kaggle training runs and results report. Co-author of the midterm report. |
-| **Ishrat Jahan** ([@ISHRAT-JAHAN-T](https://github.com/ISHRAT-JAHAN-T)) | Data collection and labelling pipeline, dataset construction (pilot, expanded set, v3 collection). Co-author of the midterm report. |
-| **Nathan Gable** ([@cse-gable](https://github.com/cse-gable)) | Parallel data collection, GitHub token handling and collection health checks; collected part of the v3 data. Co-author of the midterm report. |
-| **Jimin Shin** | _TODO: fill in._ Co-author of the midterm report. |
-
-The project was developed in the team's private lab repository. This public repository is a snapshot of the final code and results, shared with the team's agreement. The code in `evaluation/` is exactly the code that was uploaded to Kaggle for the final training runs.
-
 ## Repository layout
 
 ```
