@@ -1,0 +1,1804 @@
+{
+  "label": "PILOT DIAGNOSTICS - not a final evaluation (small sample, no repo-disjoint test split)",
+  "dataset": "dataset/pilot",
+  "group": "strict",
+  "examples": 15,
+  "versions": {
+    "model": "jinaai/jina-embeddings-v2-small-en",
+    "model_revision": "44e7d1d6caec8c883c2d4b207588504d519788d0",
+    "torch": "2.14.1",
+    "transformers": "4.46.3",
+    "sentence_transformers": "3.3.1"
+  },
+  "embedding_check": {
+    "candidate_refs": 10118,
+    "unique_path_texts": 7323,
+    "embeddings": 7323,
+    "all_candidates_embedded": true,
+    "finite": true,
+    "max_path_text_tokens": 38
+  },
+  "spec_truncation": {
+    "limit_tokens": 8192,
+    "spec_tokens_median": 995,
+    "spec_tokens_max": 4679,
+    "specs_truncated": 0,
+    "truncated_examples": []
+  },
+  "summary (mean, bootstrap 95% CI over examples)": {
+    "bm25": {
+      "RR": {
+        "mean": 0.2823,
+        "ci95": [
+          0.1094,
+          0.4893
+        ]
+      },
+      "R@1": {
+        "mean": 0.0238,
+        "ci95": [
+          0.0,
+          0.0515
+        ]
+      },
+      "R@5": {
+        "mean": 0.152,
+        "ci95": [
+          0.0365,
+          0.304
+        ]
+      },
+      "R@10": {
+        "mean": 0.214,
+        "ci95": [
+          0.0644,
+          0.3813
+        ]
+      }
+    },
+    "jina": {
+      "RR": {
+        "mean": 0.2883,
+        "ci95": [
+          0.1188,
+          0.4784
+        ]
+      },
+      "R@1": {
+        "mean": 0.0305,
+        "ci95": [
+          0.0,
+          0.0638
+        ]
+      },
+      "R@5": {
+        "mean": 0.1737,
+        "ci95": [
+          0.0489,
+          0.3253
+        ]
+      },
+      "R@10": {
+        "mean": 0.2669,
+        "ci95": [
+          0.1256,
+          0.4193
+        ]
+      }
+    },
+    "random": {
+      "RR": {
+        "mean": 0.1228,
+        "ci95": [
+          0.0585,
+          0.2111
+        ]
+      },
+      "R@1": {
+        "mean": 0.0074,
+        "ci95": [
+          0.0031,
+          0.0134
+        ]
+      },
+      "R@5": {
+        "mean": 0.0368,
+        "ci95": [
+          0.0154,
+          0.067
+        ]
+      },
+      "R@10": {
+        "mean": 0.0736,
+        "ci95": [
+          0.0307,
+          0.134
+        ]
+      }
+    }
+  },
+  "per_example": [
+    {
+      "example": "BlackBeltTechnology/pi-agent-dashboard#208",
+      "fingerprint": "e5889726cf6ab2ce",
+      "split": "train",
+      "n_candidates": 1928,
+      "n_correct": 4,
+      "bm25_correct_with_zero_score": 2,
+      "bm25": {
+        "RR": 0.011904761904761904,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.16666666666666666,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.25
+      },
+      "random": {
+        "R@1": 0.0005186721991701245,
+        "R@5": 0.0025933609958506223,
+        "R@10": 0.005186721991701245,
+        "RR": 0.013108322328145192
+      }
+    },
+    {
+      "example": "BlackBeltTechnology/pi-agent-dashboard#214",
+      "fingerprint": "7ad78c3742b1e683",
+      "split": "train",
+      "n_candidates": 1998,
+      "n_correct": 1,
+      "bm25_correct_with_zero_score": 1,
+      "bm25": {
+        "RR": 0.0005005005005005005,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.002777777777777778,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.0005005005005005005,
+        "R@5": 0.0025025025025025025,
+        "R@10": 0.005005005005005005,
+        "RR": 0.004092776703446075
+      }
+    },
+    {
+      "example": "Myriad-Dreamin/cosmo#78",
+      "fingerprint": "a72571b6c48c534b",
+      "split": "train",
+      "n_candidates": 105,
+      "n_correct": 5,
+      "bm25_correct_with_zero_score": 2,
+      "bm25": {
+        "RR": 0.3333333333333333,
+        "R@1": 0.0,
+        "R@5": 0.4,
+        "R@10": 0.6
+      },
+      "jina": {
+        "RR": 1.0,
+        "R@1": 0.2,
+        "R@5": 0.4,
+        "R@10": 0.4
+      },
+      "random": {
+        "R@1": 0.009523809523809525,
+        "R@5": 0.047619047619047616,
+        "R@10": 0.09523809523809523,
+        "RR": 0.1560691598008513
+      }
+    },
+    {
+      "example": "Myriad-Dreamin/cosmo#111",
+      "fingerprint": "b35124652c31e06e",
+      "split": "train",
+      "n_candidates": 93,
+      "n_correct": 5,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.06666666666666667,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.03225806451612903,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.010752688172043012,
+        "R@5": 0.053763440860215055,
+        "R@10": 0.10752688172043011,
+        "RR": 0.17032856931986662
+      }
+    },
+    {
+      "example": "atilladeniz/Kubeli#122",
+      "fingerprint": "0e29bb03b7bd4224",
+      "split": "val",
+      "n_candidates": 409,
+      "n_correct": 1,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.25,
+        "R@1": 0.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "jina": {
+        "RR": 0.2,
+        "R@1": 0.0,
+        "R@5": 1.0,
+        "R@10": 1.0
+      },
+      "random": {
+        "R@1": 0.0024449877750611247,
+        "R@5": 0.012224938875305624,
+        "R@10": 0.02444987775061125,
+        "RR": 0.016117733048088966
+      }
+    },
+    {
+      "example": "daemonicai/dmon-core#4",
+      "fingerprint": "4420d582224868bf",
+      "split": "val",
+      "n_candidates": 249,
+      "n_correct": 11,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.058823529411764705,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.07142857142857142,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.004016064257028112,
+        "R@5": 0.020080321285140562,
+        "R@10": 0.040160642570281124,
+        "RR": 0.14579404581634958
+      }
+    },
+    {
+      "example": "elastic/terraform-provider-elasticstack#2299",
+      "fingerprint": "6a5222def3902ee2",
+      "split": "train",
+      "n_candidates": 974,
+      "n_correct": 6,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.015873015873015872,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.25,
+        "R@1": 0.0,
+        "R@5": 0.3333333333333333,
+        "R@10": 0.5
+      },
+      "random": {
+        "R@1": 0.001026694045174538,
+        "R@5": 0.00513347022587269,
+        "R@10": 0.01026694045174538,
+        "RR": 0.03204833990335357
+      }
+    },
+    {
+      "example": "elastic/terraform-provider-elasticstack#3914",
+      "fingerprint": "9326ca598181eef6",
+      "split": "train",
+      "n_candidates": 2022,
+      "n_correct": 6,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 1.0,
+        "R@1": 0.16666666666666666,
+        "R@5": 0.3333333333333333,
+        "R@10": 0.5
+      },
+      "jina": {
+        "RR": 1.0,
+        "R@1": 0.16666666666666666,
+        "R@5": 0.5,
+        "R@10": 0.5
+      },
+      "random": {
+        "R@1": 0.0004945598417408506,
+        "R@5": 0.002472799208704253,
+        "R@10": 0.004945598417408506,
+        "RR": 0.017568583016421484
+      }
+    },
+    {
+      "example": "kniwase/WebComPy#129",
+      "fingerprint": "52ceef3971308e57",
+      "split": "val",
+      "n_candidates": 212,
+      "n_correct": 10,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 1.0,
+        "R@1": 0.1,
+        "R@5": 0.1,
+        "R@10": 0.3
+      },
+      "jina": {
+        "RR": 0.2,
+        "R@1": 0.0,
+        "R@5": 0.1,
+        "R@10": 0.3
+      },
+      "random": {
+        "R@1": 0.0047169811320754715,
+        "R@5": 0.02358490566037736,
+        "R@10": 0.04716981132075472,
+        "RR": 0.15306356266089688
+      }
+    },
+    {
+      "example": "kniwase/WebComPy#186",
+      "fingerprint": "94902f079a641a57",
+      "split": "val",
+      "n_candidates": 340,
+      "n_correct": 5,
+      "bm25_correct_with_zero_score": 1,
+      "bm25": {
+        "RR": 0.017241379310344827,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.06666666666666667,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.0029411764705882353,
+        "R@5": 0.014705882352941176,
+        "R@10": 0.029411764705882353,
+        "RR": 0.06434966988895433
+      }
+    },
+    {
+      "example": "kusari-oss/darnit#285",
+      "fingerprint": "a04bcd5ce7949f69",
+      "split": "train",
+      "n_candidates": 297,
+      "n_correct": 12,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.3333333333333333,
+        "R@1": 0.0,
+        "R@5": 0.08333333333333333,
+        "R@10": 0.08333333333333333
+      },
+      "jina": {
+        "RR": 0.1111111111111111,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.08333333333333333
+      },
+      "random": {
+        "R@1": 0.003367003367003367,
+        "R@5": 0.016835016835016835,
+        "R@10": 0.03367003367003367,
+        "RR": 0.13647914751547516
+      }
+    },
+    {
+      "example": "mckinsey/agents-at-scale-marketplace#192",
+      "fingerprint": "137d3f810686acbe",
+      "split": "train",
+      "n_candidates": 61,
+      "n_correct": 1,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.045454545454545456,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.05,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.01639344262295082,
+        "R@5": 0.08196721311475409,
+        "R@10": 0.16393442622950818,
+        "RR": 0.07698793205860147
+      }
+    },
+    {
+      "example": "modu-ai/moai-adk#1048",
+      "fingerprint": "ba23a32ed8f77f88",
+      "split": "train",
+      "n_candidates": 1317,
+      "n_correct": 3,
+      "bm25_correct_with_zero_score": 0,
+      "bm25": {
+        "RR": 0.038461538461538464,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.1111111111111111,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.3333333333333333
+      },
+      "random": {
+        "R@1": 0.0007593014426727411,
+        "R@5": 0.0037965072133637054,
+        "R@10": 0.007593014426727411,
+        "RR": 0.014282981679059897
+      }
+    },
+    {
+      "example": "tmck-code/yet-another-statusline#67",
+      "fingerprint": "9bc6f8a0398d3ec3",
+      "split": "train",
+      "n_candidates": 89,
+      "n_correct": 5,
+      "bm25_correct_with_zero_score": 4,
+      "bm25": {
+        "RR": 0.0625,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "jina": {
+        "RR": 0.0625,
+        "R@1": 0.0,
+        "R@5": 0.0,
+        "R@10": 0.0
+      },
+      "random": {
+        "R@1": 0.011235955056179775,
+        "R@5": 0.056179775280898875,
+        "R@10": 0.11235955056179775,
+        "RR": 0.17577212696494532
+      }
+    },
+    {
+      "example": "updevru/finam-terminal#1",
+      "fingerprint": "826cc98f14c6ff83",
+      "split": "train",
+      "n_candidates": 24,
+      "n_correct": 11,
+      "bm25_correct_with_zero_score": 2,
+      "bm25": {
+        "RR": 1.0,
+        "R@1": 0.09090909090909091,
+        "R@5": 0.36363636363636365,
+        "R@10": 0.7272727272727273
+      },
+      "jina": {
+        "RR": 1.0,
+        "R@1": 0.09090909090909091,
+        "R@5": 0.2727272727272727,
+        "R@10": 0.6363636363636364
+      },
+      "random": {
+        "R@1": 0.041666666666666664,
+        "R@5": 0.20833333333333334,
+        "R@10": 0.4166666666666667,
+        "RR": 0.6654920829741273
+      }
+    }
+  ],
+  "top10": {
+    "BlackBeltTechnology/pi-agent-dashboard#208": {
+      "bm25": [
+        [
+          "scripts/rebuild-and-restart.sh",
+          153.6991
+        ],
+        [
+          "packages/server/src/__tests__/pi-gateway-bind-host.test.ts",
+          76.2194
+        ],
+        [
+          "scripts/__tests__/test-up-port-derivation.test.mjs",
+          74.504
+        ],
+        [
+          "packages/server/src/git-worktree-compose.ts",
+          74.4667
+        ],
+        [
+          "packages/server/src/__tests__/is-pi-process.test.ts",
+          71.9973
+        ],
+        [
+          "packages/server/src/__tests__/git-worktree-compose.test.ts",
+          70.2419
+        ],
+        [
+          "packages/client/src/components/__tests__/SessionList.worktree-per-change.test.tsx",
+          64.9216
+        ],
+        [
+          "packages/server/src/git-worktree.ts",
+          63.6435
+        ],
+        [
+          "packages/server/src/__tests__/worktree-pi-settings-rewrite.test.ts",
+          62.8093
+        ],
+        [
+          "packages/server/src/__tests__/git-worktree.test.ts",
+          60.2926
+        ]
+      ],
+      "jina": [
+        [
+          "packages/shared/src/__tests__/binary-lookup-spawn-env.test.ts",
+          0.7985
+        ],
+        [
+          "packages/shared/src/__tests__/detached-spawn.test.ts",
+          0.7936
+        ],
+        [
+          "packages/shared/src/__tests__/spawn-session-attach-proposal.test.ts",
+          0.7932
+        ],
+        [
+          "packages/shared/src/__tests__/node-spawn.test.ts",
+          0.7912
+        ],
+        [
+          "packages/server/src/__tests__/event-wiring-worktree-rekey.test.ts",
+          0.7901
+        ],
+        [
+          "docker/test-down.sh",
+          0.7869
+        ],
+        [
+          "packages/shared/src/tool-registry/__tests__/node-script-toargv-fallback.test.ts",
+          0.7868
+        ],
+        [
+          "packages/shared/src/__tests__/session-meta-worktree.test.ts",
+          0.7857
+        ],
+        [
+          "packages/shared/src/platform/detached-spawn.ts",
+          0.7848
+        ],
+        [
+          "packages/shared/src/__tests__/spawn-mechanism.test.ts",
+          0.7845
+        ]
+      ]
+    },
+    "BlackBeltTechnology/pi-agent-dashboard#214": {
+      "bm25": [
+        [
+          "scripts/rebuild-and-restart.sh",
+          223.3085
+        ],
+        [
+          "packages/server/src/__tests__/file-absolute-containment.test.ts",
+          85.0031
+        ],
+        [
+          "packages/client/src/hooks/usePiResourceFileFetch.ts",
+          81.9672
+        ],
+        [
+          "packages/server/src/__tests__/is-pi-process.test.ts",
+          77.5836
+        ],
+        [
+          "packages/shared/src/file-kind.ts",
+          77.4195
+        ],
+        [
+          "packages/client/src/components/tool-renderers/FileLink.tsx",
+          76.4688
+        ],
+        [
+          "packages/client/src/components/tool-renderers/OpenFileButton.tsx",
+          72.9884
+        ],
+        [
+          "packages/client/src/components/DirectorySettings/FilePicker.tsx",
+          72.9082
+        ],
+        [
+          "packages/client/src/components/tool-renderers/useFileOpenRouting.ts",
+          72.5805
+        ],
+        [
+          "packages/shared/src/__tests__/resolver-parity-with-scanner.test.ts",
+          72.3288
+        ]
+      ],
+      "jina": [
+        [
+          "packages/extension/src/__tests__/fork-entryid-timing.test.ts",
+          0.7941
+        ],
+        [
+          "packages/session-distiller/src/signals.ts",
+          0.7936
+        ],
+        [
+          "packages/session-distiller/src/watermark.ts",
+          0.7901
+        ],
+        [
+          "packages/session-distiller/src/trajectory.ts",
+          0.7893
+        ],
+        [
+          "packages/extension/src/session-sync.ts",
+          0.7886
+        ],
+        [
+          "packages/shared/src/platform/commands.ts",
+          0.7877
+        ],
+        [
+          "packages/session-distiller/src/segment.ts",
+          0.7875
+        ],
+        [
+          "packages/shared/src/skill-block-parser.ts",
+          0.7862
+        ],
+        [
+          "packages/authoring-toolkit/.pi/skills/session-to-guideline/scripts/extract_session.ts",
+          0.7843
+        ],
+        [
+          "packages/client/src/lib/prompt-answer-encoder.ts",
+          0.7841
+        ]
+      ]
+    },
+    "Myriad-Dreamin/cosmo#78": {
+      "bm25": [
+        [
+          "crates/uri-sys/src/lib.rs",
+          24.3295
+        ],
+        [
+          "editors/vscode/src/cosmos-host.ts",
+          10.1434
+        ],
+        [
+          "scripts/build-cosmos-lsp-host.mjs",
+          10.1434
+        ],
+        [
+          "editors/vscode/scripts/copy-cosmos-package.mjs",
+          9.6226
+        ],
+        [
+          "editors/vscode/test/cosmos-host.test.cjs",
+          9.6226
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/CosmosPackageTests.scala",
+          8.3383
+        ],
+        [
+          "packages/cosmo/src/main/scala/cosmo/linker/HeadOnly.scala",
+          4.0
+        ],
+        [
+          "packages/cosmo/src/main/scala/cosmo/artifact/ScopeJson.scala",
+          3.204
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/NlohmannJsonDependency.scala",
+          3.204
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Core0JsonBridgeTests.scala",
+          3.0675
+        ]
+      ],
+      "jina": [
+        [
+          "editors/vscode/test/cosmos-host.test.cjs",
+          0.8039
+        ],
+        [
+          "editors/vscode/src/cosmos-host.ts",
+          0.7912
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/CosmosPackageTests.scala",
+          0.7895
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Cosmo1IrModelVerifierTests.scala",
+          0.7877
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Cosmo1DeclarationResolutionTests.scala",
+          0.7849
+        ],
+        [
+          "packages/cosmo/src/test/scala/cosmo/Cosmo1Stage1PathFsTests.scala",
+          0.7848
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Cosmo1NameResolutionTests.scala",
+          0.7841
+        ],
+        [
+          "scripts/validateCosmo0Docs.js",
+          0.7793
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Core0ArenaIdTests.scala",
+          0.7789
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Cosmo1BasicExpressionTypecheckingTests.scala",
+          0.7786
+        ]
+      ]
+    },
+    "Myriad-Dreamin/cosmo#111": {
+      "bm25": [
+        [
+          "packages/cosmo-clang-sys/include/cosmo_clang_sys.h",
+          172.8232
+        ],
+        [
+          "packages/cosmo-clang-sys/src/cosmo_clang_sys.cc",
+          152.5502
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/backend/cpp/NlohmannJsonDependency.scala",
+          58.4447
+        ],
+        [
+          "cmd/cosmoc/main.cc",
+          52.9234
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/backend/support/Library.scala",
+          46.0821
+        ],
+        [
+          "crates/support-smoke/src/lib.rs",
+          41.8628
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/SupportLibraryPipelineTests.scala",
+          39.8898
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/TraitSupportTests.scala",
+          28.6548
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Core0JsonBridgeTests.scala",
+          28.4564
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/ParserFixtureManifest.scala",
+          25.2618
+        ]
+      ],
+      "jina": [
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/backend/cpp/Backend.scala",
+          0.8515
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/CppBackendTests.scala",
+          0.8511
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/Cosmo1Stage1LexerTests.scala",
+          0.8464
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/LirTests.scala",
+          0.8432
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/LirLowererTests.scala",
+          0.8428
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/lir/Lir.scala",
+          0.8425
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/backend/cpp/NlohmannJsonDependency.scala",
+          0.8418
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/lir/TypeChecker.scala",
+          0.8417
+        ],
+        [
+          "packages/cosmo0/src/test/scala/cosmo0/LsBasePackageTests.scala",
+          0.8395
+        ],
+        [
+          "packages/cosmo0/src/main/scala/cosmo0/lir/Lowerer.scala",
+          0.8393
+        ]
+      ]
+    },
+    "atilladeniz/Kubeli#122": {
+      "bm25": [
+        [
+          "src/components/ui/command.tsx",
+          51.4283
+        ],
+        [
+          "src/lib/tauri/mock.ts",
+          29.5538
+        ],
+        [
+          "src-tauri/src/k8s/client.rs",
+          19.8868
+        ],
+        [
+          "src/lib/tauri/commands.ts",
+          13.8819
+        ],
+        [
+          "src-tauri/src/ai/commands.rs",
+          11.2043
+        ],
+        [
+          "src-tauri/src/commands/clusters.rs",
+          11.2043
+        ],
+        [
+          "src-tauri/src/commands/debug.rs",
+          11.2043
+        ],
+        [
+          "src-tauri/src/commands/flux.rs",
+          11.2043
+        ],
+        [
+          "src-tauri/src/commands/graph.rs",
+          11.2043
+        ],
+        [
+          "src-tauri/src/commands/helm.rs",
+          11.2043
+        ]
+      ],
+      "jina": [
+        [
+          "src-tauri/src/commands/mod.rs",
+          0.8338
+        ],
+        [
+          "src-tauri/build.rs",
+          0.8336
+        ],
+        [
+          "src-tauri/src/commands/portforward.rs",
+          0.8329
+        ],
+        [
+          "src-tauri/src/commands/shell.rs",
+          0.8326
+        ],
+        [
+          "src/lib/tauri/commands.ts",
+          0.8311
+        ],
+        [
+          "src-tauri/src/ai/context_builder.rs",
+          0.8278
+        ],
+        [
+          "src-tauri/src/commands/flux.rs",
+          0.8265
+        ],
+        [
+          "src-tauri/src/commands/helm.rs",
+          0.826
+        ],
+        [
+          "src-tauri/src/commands/mcp.rs",
+          0.8221
+        ],
+        [
+          "src-tauri/src/commands/debug.rs",
+          0.8213
+        ]
+      ]
+    },
+    "daemonicai/dmon-core#4": {
+      "bm25": [
+        [
+          "src/Dmon.Core/Extensions/Security/ExtensionSourceFetcher.cs",
+          111.8597
+        ],
+        [
+          "extensions/Dmon.Extensions.Omlx/OmlxConfig.cs",
+          108.3617
+        ],
+        [
+          "src/Dmon.Core/Extensions/Security/IExtensionSourceFetcher.cs",
+          106.7215
+        ],
+        [
+          "src/Dmon.Core/Config/AgentConfigResolver.cs",
+          104.7685
+        ],
+        [
+          "src/Dmon.Core/Config/AgentConfigResult.cs",
+          104.7685
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/ParsedExtensionSourceTests.cs",
+          103.9806
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/Security/ExtensionSourceFetcherTests.cs",
+          102.0346
+        ],
+        [
+          "src/Dmon.Core/Extensions/Security/SourceNotAvailableException.cs",
+          101.2537
+        ],
+        [
+          "test/Dmon.Core.Tests/Config/AgentConfigResolverTests.cs",
+          97.9179
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/Security/ExtensionSourceFetcherIntegrationTests.cs",
+          97.7421
+        ]
+      ],
+      "jina": [
+        [
+          "extensions/Dmon.Extensions.Omlx/OmlxConfig.cs",
+          0.8201
+        ],
+        [
+          "test/Dmon.Extensions.Omlx.Tests/OmlxConfigTests.cs",
+          0.8147
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/CsxScriptLoaderTests.cs",
+          0.8114
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/NuGetExtensionLoaderTests.cs",
+          0.8103
+        ],
+        [
+          "test/Dmon.Extensions.Tests/IDaemonExtensionContractTests.cs",
+          0.8083
+        ],
+        [
+          "src/Dmon.Core/Extensions/IExtensionLoader.cs",
+          0.8073
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/NuGetExtensionLoaderDependencyTests.cs",
+          0.8062
+        ],
+        [
+          "test/Dmon.Core.Tests/Extensions/ParsedExtensionSourceTests.cs",
+          0.8043
+        ],
+        [
+          "test/Dmon.Extensions.Tests/DaemonAIFunctionFactoryTests.cs",
+          0.8022
+        ],
+        [
+          "src/Dmon.Core/Extensions/ExtensionLoadResult.cs",
+          0.7995
+        ]
+      ]
+    },
+    "elastic/terraform-provider-elasticstack#2299": {
+      "bm25": [
+        [
+          "internal/kibana/synthetics/api_client.go",
+          159.1018
+        ],
+        [
+          "internal/clients/api_client.go",
+          136.3731
+        ],
+        [
+          "internal/clients/api_client_kibana_test.go",
+          133.2967
+        ],
+        [
+          "internal/kibana/security_detection_rule/models_from_api_type_utils.go",
+          110.5816
+        ],
+        [
+          "libs/go-kibana-rest/kbapi/api.kibana_synthetics.go",
+          106.9207
+        ],
+        [
+          "internal/clients/kibana_scoped_client.go",
+          105.3335
+        ],
+        [
+          "internal/elasticsearch/security/api_key/resource.go",
+          104.7223
+        ],
+        [
+          "internal/clients/provider_client_factory.go",
+          102.7828
+        ],
+        [
+          "libs/go-kibana-rest/kbapi/api.kibana_synthetics_test.go",
+          101.7215
+        ],
+        [
+          "internal/fleet/elastic_defend_integration_policy/private_state.go",
+          98.3269
+        ]
+      ],
+      "jina": [
+        [
+          "internal/kibana/security_exception_item/resource.go",
+          0.8665
+        ],
+        [
+          "internal/kibana/connectors/resource_test.go",
+          0.8635
+        ],
+        [
+          "internal/kibana/security_exception_item/models.go",
+          0.8619
+        ],
+        [
+          "internal/kibana/synthetics/privatelocation/schema.go",
+          0.8619
+        ],
+        [
+          "internal/kibana/synthetics/privatelocation/schema_test.go",
+          0.8613
+        ],
+        [
+          "internal/kibana/synthetics/privatelocation/resource.go",
+          0.8608
+        ],
+        [
+          "internal/kibana/synthetics/privatelocation/read.go",
+          0.8583
+        ],
+        [
+          "internal/kibana/security_enable_rule/resource.go",
+          0.8574
+        ],
+        [
+          "internal/kibana/prebuilt_rules/resource.go",
+          0.8574
+        ],
+        [
+          "internal/kibana/synthetics/api_client.go",
+          0.8573
+        ]
+      ]
+    },
+    "elastic/terraform-provider-elasticstack#3914": {
+      "bm25": [
+        [
+          "internal/elasticsearch/index/template/state_upgrade.go",
+          261.0442
+        ],
+        [
+          "internal/elasticsearch/index/template/state_upgrade_test.go",
+          250.6684
+        ],
+        [
+          "internal/elasticsearch/cluster/settings/state_upgrade.go",
+          213.8218
+        ],
+        [
+          "internal/elasticsearch/cluster/settings/state_upgrade_test.go",
+          206.1078
+        ],
+        [
+          "internal/elasticsearch/index/template/version_requirements_test.go",
+          205.0017
+        ],
+        [
+          "internal/kibana/dashboard/lenscommon/empty_as_null_test.go",
+          200.6661
+        ],
+        [
+          "internal/elasticsearch/index/template/acc_from_sdk_test.go",
+          189.3781
+        ],
+        [
+          "internal/elasticsearch/index/template/index_settings_acc_helpers_test.go",
+          182.1594
+        ],
+        [
+          "provider/plugin_framework.go",
+          179.2686
+        ],
+        [
+          "internal/stateutil/state_upgrade.go",
+          165.4932
+        ]
+      ],
+      "jina": [
+        [
+          "internal/elasticsearch/index/template/state_upgrade_test.go",
+          0.8173
+        ],
+        [
+          "internal/elasticsearch/index/template/state_upgrade.go",
+          0.8092
+        ],
+        [
+          "internal/elasticsearch/index/componenttemplate/state_upgrade_test.go",
+          0.8035
+        ],
+        [
+          "internal/elasticsearch/index/template/version_requirements_test.go",
+          0.8024
+        ],
+        [
+          "internal/elasticsearch/transform/state_upgrade_test.go",
+          0.7999
+        ],
+        [
+          "internal/utils/planmodifiers/bool_default.go",
+          0.7986
+        ],
+        [
+          "internal/elasticsearch/index/templateilmattachment/models_test.go",
+          0.7977
+        ],
+        [
+          "internal/elasticsearch/index/templateutil/expand_test.go",
+          0.7972
+        ],
+        [
+          "internal/elasticsearch/index/template/update_workaround_test.go",
+          0.7972
+        ],
+        [
+          "internal/elasticsearch/index/componenttemplate/version_requirements_test.go",
+          0.7965
+        ]
+      ]
+    },
+    "kniwase/WebComPy#129": {
+      "bm25": [
+        [
+          "webcompy/app/_config.py",
+          43.891
+        ],
+        [
+          "webcompy/cli/template_data/webcompy_config.py",
+          28.7619
+        ],
+        [
+          "docs_src/webcompy_config.py",
+          28.0671
+        ],
+        [
+          "tests/e2e/webcompy_config.py",
+          28.0671
+        ],
+        [
+          "webcompy/cli/template_data/webcompy_server_config.py",
+          26.9589
+        ],
+        [
+          "docs_src/webcompy_server_config.py",
+          25.9745
+        ],
+        [
+          "tests/e2e/webcompy_server_config.py",
+          25.9745
+        ],
+        [
+          "tests/test_config_dataclasses.py",
+          25.1495
+        ],
+        [
+          "tests/test_config_discovery.py",
+          25.1495
+        ],
+        [
+          "webcompy/cli/_pyodide_downloader.py",
+          22.581
+        ]
+      ],
+      "jina": [
+        [
+          "webcompy/cli/template_data/app/components/__init__.py",
+          0.8102
+        ],
+        [
+          "webcompy/cli/template_data/app/__init__.py",
+          0.8053
+        ],
+        [
+          "webcompy/cli/template_data/app/components/root.py",
+          0.805
+        ],
+        [
+          "webcompy/cli/__init__.py",
+          0.802
+        ],
+        [
+          "webcompy/app/_config.py",
+          0.8018
+        ],
+        [
+          "webcompy/utils/__init__.py",
+          0.8018
+        ],
+        [
+          "webcompy/cli/_pyodide_downloader.py",
+          0.7993
+        ],
+        [
+          "webcompy/cli/_dependency_resolver.py",
+          0.7981
+        ],
+        [
+          "tests/test_pyodide_downloader.py",
+          0.7972
+        ],
+        [
+          "webcompy/cli/_argparser.py",
+          0.7967
+        ]
+      ]
+    },
+    "kniwase/WebComPy#186": {
+      "bm25": [
+        [
+          "tests/test_preserve_children.py",
+          219.9141
+        ],
+        [
+          "packages/webcompy/src/webcompy/elements/types/_element.py",
+          192.051
+        ],
+        [
+          "packages/webcompy/src/webcompy/elements/typealias/_element_property.py",
+          175.8197
+        ],
+        [
+          "tests/test_async_component_setup.py",
+          113.3988
+        ],
+        [
+          "packages/webcompy/src/webcompy/ports/_browser/_dom.py",
+          99.9728
+        ],
+        [
+          "tests/test_elements_browser.py",
+          88.7819
+        ],
+        [
+          "tests/test_server_rendering.py",
+          83.2513
+        ],
+        [
+          "packages/webcompy/src/webcompy/components/_generator.py",
+          76.4031
+        ],
+        [
+          "docs_app/pages/not_found.py",
+          72.4793
+        ],
+        [
+          "packages/webcompy/src/webcompy/ports/_browser/_pyscript.py",
+          72.08
+        ]
+      ],
+      "jina": [
+        [
+          "tests/test_elements_browser.py",
+          0.816
+        ],
+        [
+          "packages/webcompy/src/webcompy/elements/_dom_objs.py",
+          0.8021
+        ],
+        [
+          "packages/webcompy/src/webcompy/ports/_browser/_dom.py",
+          0.7963
+        ],
+        [
+          "tests/test_elements.py",
+          0.7947
+        ],
+        [
+          "tests/test_server_rendering.py",
+          0.7925
+        ],
+        [
+          "packages/webcompy-server/src/webcompy_server/ports/_dom.py",
+          0.791
+        ],
+        [
+          "packages/webcompy/src/webcompy/components/_reactive_scoped_style.py",
+          0.7905
+        ],
+        [
+          "packages/webcompy-testing/src/webcompy_testing/_dom.py",
+          0.7901
+        ],
+        [
+          "packages/webcompy/src/webcompy/ports/_dom.py",
+          0.7898
+        ],
+        [
+          "packages/webcompy/src/webcompy/elements/types/_switch.py",
+          0.7888
+        ]
+      ]
+    },
+    "kusari-oss/darnit#285": {
+      "bm25": [
+        [
+          "tests/darnit_baseline/threat_model/fixtures/go_http_handler/main.go",
+          311.7755
+        ],
+        [
+          "tests/darnit_baseline/threat_model/fixtures/red_herrings/go_config_getter.go",
+          211.5779
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/queries/go.py",
+          167.8642
+        ],
+        [
+          "tests/darnit/test_cli.py",
+          141.9155
+        ],
+        [
+          "tests/darnit_baseline/threat_model/test_file_discovery.py",
+          137.6419
+        ],
+        [
+          "tests/darnit_baseline/threat_model/renderers/test_group_file.py",
+          127.3338
+        ],
+        [
+          "packages/darnit/src/darnit/cli.py",
+          125.7214
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/file_discovery.py",
+          119.0824
+        ],
+        [
+          "tests/darnit_baseline/attestation/test_generator.py",
+          111.7778
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/renderers/group_file.py",
+          110.4871
+        ]
+      ],
+      "jina": [
+        [
+          "tests/darnit_baseline/threat_model/fixtures/red_herrings/go_config_getter.go",
+          0.818
+        ],
+        [
+          "tests/darnit_baseline/threat_model/test_file_discovery.py",
+          0.8164
+        ],
+        [
+          "tests/darnit_baseline/threat_model/fixtures/red_herrings/string_subprocess.py",
+          0.8159
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/file_discovery.py",
+          0.8142
+        ],
+        [
+          "tests/darnit_baseline/threat_model/fixtures/red_herrings/commented_eval.py",
+          0.8121
+        ],
+        [
+          "tests/darnit_baseline/threat_model/renderers/test_group_file.py",
+          0.8113
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/opengrep_runner.py",
+          0.8102
+        ],
+        [
+          "tests/darnit_baseline/threat_model/fixtures/red_herrings/docstring_postgres.py",
+          0.8102
+        ],
+        [
+          "packages/darnit-baseline/src/darnit_baseline/threat_model/discovery_models.py",
+          0.8082
+        ],
+        [
+          "tests/darnit_baseline/threat_model/fixtures/config_driven_subprocess/app.py",
+          0.8081
+        ]
+      ]
+    },
+    "mckinsey/agents-at-scale-marketplace#192": {
+      "bm25": [
+        [
+          "services/ark-sandbox/src/controller/sandbox.py",
+          106.5656
+        ],
+        [
+          "services/ark-sandbox/src/sandbox_mcp/__init__.py",
+          92.0285
+        ],
+        [
+          "services/ark-sandbox/src/sandbox_mcp/server.py",
+          92.0285
+        ],
+        [
+          "services/ark-sandbox/src/sandbox_mcp/tools.py",
+          92.0285
+        ],
+        [
+          "services/ark-sandbox/src/controller/pool.py",
+          91.4331
+        ],
+        [
+          "services/ark-sandbox/scripts/run_controller.py",
+          86.9622
+        ],
+        [
+          "services/ark-sandbox/src/controller/__init__.py",
+          83.5705
+        ],
+        [
+          "services/ark-sandbox/src/__init__.py",
+          76.5997
+        ],
+        [
+          "services/ark-sandbox/src/__main__.py",
+          76.5997
+        ],
+        [
+          "services/ark-sandbox/src/main.py",
+          76.5997
+        ]
+      ],
+      "jina": [
+        [
+          "services/ark-sandbox/tests/test_basic.py",
+          0.81
+        ],
+        [
+          "services/ark-sandbox/tests/test_k8s_manager.py",
+          0.8057
+        ],
+        [
+          "services/ark-sandbox/src/__init__.py",
+          0.8026
+        ],
+        [
+          "services/ark-sandbox/tests/__init__.py",
+          0.8021
+        ],
+        [
+          "services/ark-sandbox/src/sandbox_mcp/__init__.py",
+          0.801
+        ],
+        [
+          "services/ark-sandbox/tests/test_templates.py",
+          0.8001
+        ],
+        [
+          "services/ark-sandbox/tests/test_mcp_tools.py",
+          0.7998
+        ],
+        [
+          "services/ark-sandbox/src/k8s/__init__.py",
+          0.7997
+        ],
+        [
+          "services/ark-sandbox/src/controller/__init__.py",
+          0.7942
+        ],
+        [
+          "services/ark-sandbox/src/sandbox_mcp/tools.py",
+          0.7941
+        ]
+      ]
+    },
+    "modu-ai/moai-adk#1048": {
+      "bm25": [
+        [
+          ".moai/design/SPEC-V3R3-CLI-TUI-001/source/project/scenes.jsx",
+          297.1813
+        ],
+        [
+          ".moai/design/SPEC-V3R3-CLI-TUI-001/source/project/screens.jsx",
+          297.1813
+        ],
+        [
+          ".moai/design/SPEC-V3R3-CLI-TUI-001/source/project/terminals.jsx",
+          297.1813
+        ],
+        [
+          ".moai/design/SPEC-V3R3-CLI-TUI-001/source/project/tui.jsx",
+          297.1813
+        ],
+        [
+          ".moai/status_line.sh",
+          287.4905
+        ],
+        [
+          ".moai/design/SPEC-V3R3-CLI-TUI-001/source/project/design-canvas.jsx",
+          283.0415
+        ],
+        [
+          ".moai/brain/IDEA-002/claude-design-handoff/project/app.jsx",
+          275.2957
+        ],
+        [
+          ".moai/brain/IDEA-002/claude-design-handoff/project/data.js",
+          275.2957
+        ],
+        [
+          ".moai/brain/IDEA-002/claude-design-handoff/project/overlays.jsx",
+          275.2957
+        ],
+        [
+          ".moai/brain/IDEA-002/claude-design-handoff/project/screens.jsx",
+          275.2957
+        ]
+      ],
+      "jina": [
+        [
+          ".moai/scripts/status-drift-cleanup.go",
+          0.8375
+        ],
+        [
+          ".moai/status_line.sh",
+          0.826
+        ],
+        [
+          "internal/cli/update_cleanup_unix.go",
+          0.8259
+        ],
+        [
+          ".moai/scripts/lint-skip-cleanup.go",
+          0.8194
+        ],
+        [
+          "internal/cli/update_cleanup.go",
+          0.8177
+        ],
+        [
+          "internal/cli/update_archive.go",
+          0.8141
+        ],
+        [
+          "internal/migration/version_unix.go",
+          0.8128
+        ],
+        [
+          "internal/cli/version.go",
+          0.8128
+        ],
+        [
+          "internal/cli/update.go",
+          0.812
+        ],
+        [
+          "internal/permission/migration.go",
+          0.8098
+        ]
+      ]
+    },
+    "tmck-code/yet-another-statusline#67": {
+      "bm25": [
+        [
+          "claude/yas/render/text.py",
+          48.4763
+        ],
+        [
+          "test/test_context_line.py",
+          11.9668
+        ],
+        [
+          "claude/yas/render/__init__.py",
+          4.598
+        ],
+        [
+          "claude/yas/render/borders.py",
+          4.598
+        ],
+        [
+          "claude/yas/render/gradient.py",
+          4.598
+        ],
+        [
+          "claude/yas/render/metrics.py",
+          4.598
+        ],
+        [
+          "claude/yas/render/pill.py",
+          4.598
+        ],
+        [
+          "test/test_render_callable.py",
+          4.598
+        ],
+        [
+          "claude/yas/render/tasks_view.py",
+          4.2383
+        ],
+        [
+          "test/helper.py",
+          4.2049
+        ]
+      ],
+      "jina": [
+        [
+          "test/test_layout_tasks.py",
+          0.7795
+        ],
+        [
+          "test/test_task_list.py",
+          0.7784
+        ],
+        [
+          "test/test_transcript_usage_props.py",
+          0.7761
+        ],
+        [
+          "test/test_tasks_view.py",
+          0.775
+        ],
+        [
+          "test/test_session_elapsed.py",
+          0.7743
+        ],
+        [
+          "claude/yas/render/tasks_view.py",
+          0.7724
+        ],
+        [
+          "claude/yas/info/tasks.py",
+          0.7708
+        ],
+        [
+          "test/test_transcript_usage.py",
+          0.7702
+        ],
+        [
+          "test/test_context_line.py",
+          0.768
+        ],
+        [
+          "hooks/yas-prompt-hook.py",
+          0.7659
+        ]
+      ]
+    },
+    "updevru/finam-terminal#1": {
+      "bm25": [
+        [
+          "api/client.go",
+          4.8692
+        ],
+        [
+          "api/client_test.go",
+          4.3279
+        ],
+        [
+          "main.go",
+          3.3999
+        ],
+        [
+          "ui/data.go",
+          3.3518
+        ],
+        [
+          "ui/portfolio_test.go",
+          2.9792
+        ],
+        [
+          "ui/app.go",
+          0.3771
+        ],
+        [
+          "ui/components.go",
+          0.3771
+        ],
+        [
+          "ui/gradient.go",
+          0.3771
+        ],
+        [
+          "ui/input.go",
+          0.3771
+        ],
+        [
+          "ui/render.go",
+          0.3771
+        ]
+      ],
+      "jina": [
+        [
+          "models/models.go",
+          0.771
+        ],
+        [
+          "ui/portfolio_test.go",
+          0.7637
+        ],
+        [
+          "ui/setup.go",
+          0.7522
+        ],
+        [
+          "models/models_test.go",
+          0.7505
+        ],
+        [
+          "main.go",
+          0.7489
+        ],
+        [
+          "ui/input.go",
+          0.7422
+        ],
+        [
+          "ui/utils.go",
+          0.7382
+        ],
+        [
+          "ui/components.go",
+          0.7327
+        ],
+        [
+          "api/client.go",
+          0.7308
+        ],
+        [
+          "config/config.go",
+          0.7265
+        ]
+      ]
+    }
+  }
+}

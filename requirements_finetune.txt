@@ -1,0 +1,6 @@
+# Fine-tuning environment (evaluation/finetune/), versions used on Kaggle (T4 GPU).
+# Jina v2's custom model code needs transformers < 5.
+# torch is taken from the Kaggle image (CUDA build).
+transformers==4.45.2
+sentence-transformers==3.0.1
+rank-bm25

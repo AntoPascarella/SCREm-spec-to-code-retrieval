@@ -1,0 +1,14 @@
+# Jina v2 baseline environment
+# Must be installed in a SEPARATE virtual environment from requirements.txt.
+# Jina v2's custom BERT code requires transformers<5; the main env uses transformers 5.x.
+#
+# Setup:
+#   python3 -m venv evaluation/baselines/jina_venv
+#   evaluation/baselines/jina_venv/bin/pip install -r requirements_jina.txt
+#
+# Run:
+#   evaluation/baselines/jina_venv/bin/python3 evaluation/baselines/run_jina_baseline.py
+
+transformers==4.45.2
+sentence-transformers==3.0.1
+numpy

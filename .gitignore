@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+evaluation/baselines/jina_venv/
+
+# Data and models (not redistributed; see README)
+dataset/
+data_cache/
+*.jsonl
+*.sqlite
+*.parquet
+*.safetensors
+*.bin
+*.zip
+runs/
+.cache/
+
+# Local credentials
+.env
+.env.*
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,1563 @@
+[
+  {
+    "repo_name": "Flopsstuff/ksef-client-ts",
+    "pr_number": 3,
+    "spec_id": "fa6ff64a0d5e07f6",
+    "spec_path": "openspec/specs/cli-invoice/spec.md",
+    "primary_pr_number": 4
+  },
+  {
+    "repo_name": "codeready-toolchain/claw-operator",
+    "pr_number": 46,
+    "spec_id": "4b026de3597697e2",
+    "spec_path": "openspec/specs/gateway-token-secret/spec.md",
+    "primary_pr_number": 40
+  },
+  {
+    "repo_name": "codeready-toolchain/claw-operator",
+    "pr_number": 75,
+    "spec_id": "4b026de3597697e2",
+    "spec_path": "openspec/specs/gateway-token-secret/spec.md",
+    "primary_pr_number": 40
+  },
+  {
+    "repo_name": "epam/ai-dial-admin-frontend",
+    "pr_number": 3065,
+    "spec_id": "f77b8b1b36cf7a6b",
+    "spec_path": "openspec/specs/usage-log-pagination/spec.md",
+    "primary_pr_number": 3431
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 587,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 617,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 695,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 780,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 794,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 923,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 932,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 952,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 962,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1011,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1071,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1325,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1332,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1380,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1388,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "netclaw-dev/netclaw",
+    "pr_number": 1407,
+    "spec_id": "f596e115af6710eb",
+    "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+    "primary_pr_number": 1044
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 72,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 107,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 229,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 259,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 293,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 451,
+    "spec_id": "8cd738e6c42f0531",
+    "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+    "primary_pr_number": 71
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 304,
+    "spec_id": "d2608d99cbfb97f4",
+    "spec_path": "openspec/specs/always-open-home/spec.md",
+    "primary_pr_number": 404
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 430,
+    "spec_id": "d2608d99cbfb97f4",
+    "spec_path": "openspec/specs/always-open-home/spec.md",
+    "primary_pr_number": 404
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 4,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 5,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 16,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 22,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 127,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "yazelin/ching-tech-os",
+    "pr_number": 129,
+    "spec_id": "4dd27bd9e45a3046",
+    "spec_path": "openspec/specs/line-bot/spec.md",
+    "primary_pr_number": 1
+  },
+  {
+    "repo_name": "Badminton-Apps/badman",
+    "pr_number": 903,
+    "spec_id": "32545e4f75978422",
+    "spec_path": "specs/008-reorder-teams-atomic/spec.md",
+    "primary_pr_number": 890
+  },
+  {
+    "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+    "pr_number": 228,
+    "spec_id": "7a805ab2e36524bb",
+    "spec_path": "openspec/specs/server-session-hydration/spec.md",
+    "primary_pr_number": 134
+  },
+  {
+    "repo_name": "Soju06/codex-lb",
+    "pr_number": 1060,
+    "spec_id": "2364cc96ee7ee45d",
+    "spec_path": "openspec/changes/add-reports-page/specs/frontend-architecture/spec.md",
+    "primary_pr_number": 854
+  },
+  {
+    "repo_name": "Splode/pomotroid",
+    "pr_number": 396,
+    "spec_id": "d12e0b9bbbfcea34",
+    "spec_path": "openspec/changes/archive/2026-03-11-autoupdate/specs/autoupdate/spec.md",
+    "primary_pr_number": 343
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 304,
+    "spec_id": "b80a997402aade65",
+    "spec_path": "openspec/specs/llm/spec.md",
+    "primary_pr_number": 383
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 377,
+    "spec_id": "b80a997402aade65",
+    "spec_path": "openspec/specs/llm/spec.md",
+    "primary_pr_number": 383
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 478,
+    "spec_id": "b80a997402aade65",
+    "spec_path": "openspec/specs/llm/spec.md",
+    "primary_pr_number": 383
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 297,
+    "spec_id": "504dc05eebe9e3f5",
+    "spec_path": "openspec/specs/eval_log/spec.md",
+    "primary_pr_number": 400
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 366,
+    "spec_id": "504dc05eebe9e3f5",
+    "spec_path": "openspec/specs/eval_log/spec.md",
+    "primary_pr_number": 400
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 491,
+    "spec_id": "504dc05eebe9e3f5",
+    "spec_path": "openspec/specs/eval_log/spec.md",
+    "primary_pr_number": 400
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 404,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 408,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 414,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 416,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 417,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 419,
+    "spec_id": "7ea0e7c990e66588",
+    "spec_path": "openspec/specs/auto-fix/spec.md",
+    "primary_pr_number": 437
+  },
+  {
+    "repo_name": "The-AI-Alliance/cube-harness",
+    "pr_number": 365,
+    "spec_id": "af842c399a3fa2e9",
+    "spec_path": "openspec/specs/episode/spec.md",
+    "primary_pr_number": 454
+  },
+  {
+    "repo_name": "UseJunior/safe-docx",
+    "pr_number": 419,
+    "spec_id": "a24e187a2c897cfb",
+    "spec_path": "openspec/specs/cross-implementation-conformance/spec.md",
+    "primary_pr_number": 468
+  },
+  {
+    "repo_name": "UseJunior/safe-docx",
+    "pr_number": 513,
+    "spec_id": "a24e187a2c897cfb",
+    "spec_path": "openspec/specs/cross-implementation-conformance/spec.md",
+    "primary_pr_number": 468
+  },
+  {
+    "repo_name": "alibaba/druid",
+    "pr_number": 6602,
+    "spec_id": "830649ad71bf7294",
+    "spec_path": "openspec/specs/sql-parser-core/spec.md",
+    "primary_pr_number": 6606
+  },
+  {
+    "repo_name": "alibaba/druid",
+    "pr_number": 6607,
+    "spec_id": "830649ad71bf7294",
+    "spec_path": "openspec/specs/sql-parser-core/spec.md",
+    "primary_pr_number": 6606
+  },
+  {
+    "repo_name": "alibaba/druid",
+    "pr_number": 6645,
+    "spec_id": "830649ad71bf7294",
+    "spec_path": "openspec/specs/sql-parser-core/spec.md",
+    "primary_pr_number": 6606
+  },
+  {
+    "repo_name": "alkem-io/server",
+    "pr_number": 5539,
+    "spec_id": "f6e77bafd5be2745",
+    "spec_path": "specs/002-schema-contract-diffing/spec.md",
+    "primary_pr_number": 5471
+  },
+  {
+    "repo_name": "bug-ops/zeph",
+    "pr_number": 2882,
+    "spec_id": "41c2b243e7bdf6e7",
+    "spec_path": "specs/035-profiling/spec.md",
+    "primary_pr_number": 2862
+  },
+  {
+    "repo_name": "bug-ops/zeph",
+    "pr_number": 4871,
+    "spec_id": "41c2b243e7bdf6e7",
+    "spec_path": "specs/035-profiling/spec.md",
+    "primary_pr_number": 2862
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 9,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 17,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 56,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 79,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 109,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 111,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 112,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 113,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 117,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 135,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 146,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 149,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 151,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 152,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 153,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 155,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 160,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 161,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 163,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 167,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 168,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 178,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 183,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 185,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 189,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 212,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 218,
+    "spec_id": "3a5cac6c096ba8ac",
+    "spec_path": "openspec/specs/analyzer/spec.md",
+    "primary_pr_number": 162
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 190,
+    "spec_id": "9e80c24736184a79",
+    "spec_path": "openspec/specs/config/spec.md",
+    "primary_pr_number": 191
+  },
+  {
+    "repo_name": "clay-good/OpenLore",
+    "pr_number": 51,
+    "spec_id": "aa6c83702ce076b2",
+    "spec_path": "openspec/specs/llm/spec.md",
+    "primary_pr_number": 73
+  },
+  {
+    "repo_name": "codeready-toolchain/claw-operator",
+    "pr_number": 44,
+    "spec_id": "d98676843a9d9938",
+    "spec_path": "openspec/changes/archive/2026-04-03-refactor-single-kustomize-controller/specs/unified-kustomize-controller/spec.md",
+    "primary_pr_number": 13
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2043,
+    "spec_id": "c7875627190dd5d3",
+    "spec_path": "openspec/specs/elasticsearch-index/spec.md",
+    "primary_pr_number": 2112
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2321,
+    "spec_id": "c7875627190dd5d3",
+    "spec_path": "openspec/specs/elasticsearch-index/spec.md",
+    "primary_pr_number": 2112
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2542,
+    "spec_id": "c7875627190dd5d3",
+    "spec_path": "openspec/specs/elasticsearch-index/spec.md",
+    "primary_pr_number": 2112
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2589,
+    "spec_id": "c7875627190dd5d3",
+    "spec_path": "openspec/specs/elasticsearch-index/spec.md",
+    "primary_pr_number": 2112
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2851,
+    "spec_id": "c7875627190dd5d3",
+    "spec_path": "openspec/specs/elasticsearch-index/spec.md",
+    "primary_pr_number": 2112
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2127,
+    "spec_id": "e6e07075bda05c15",
+    "spec_path": "openspec/specs/acceptance-test-config-directory-lint/spec.md",
+    "primary_pr_number": 2293
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2086,
+    "spec_id": "25c7828166bc29ba",
+    "spec_path": "openspec/specs/fleet-agent-policy/spec.md",
+    "primary_pr_number": 2703
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2262,
+    "spec_id": "25c7828166bc29ba",
+    "spec_path": "openspec/specs/fleet-agent-policy/spec.md",
+    "primary_pr_number": 2703
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3937,
+    "spec_id": "25c7828166bc29ba",
+    "spec_path": "openspec/specs/fleet-agent-policy/spec.md",
+    "primary_pr_number": 2703
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 1963,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3009,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3014,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3023,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3175,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3998,
+    "spec_id": "42073bf3d589581e",
+    "spec_path": "openspec/specs/elasticsearch-index-component-template/spec.md",
+    "primary_pr_number": 2963
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2567,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2695,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2713,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2985,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3061,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3592,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3607,
+    "spec_id": "4595e8362c4ae3db",
+    "spec_path": "openspec/specs/entitycore-resource-envelope/spec.md",
+    "primary_pr_number": 3084
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2160,
+    "spec_id": "511662b6006374d5",
+    "spec_path": "openspec/specs/elasticsearch-security-role/spec.md",
+    "primary_pr_number": 3701
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2633,
+    "spec_id": "511662b6006374d5",
+    "spec_path": "openspec/specs/elasticsearch-security-role/spec.md",
+    "primary_pr_number": 3701
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2847,
+    "spec_id": "511662b6006374d5",
+    "spec_path": "openspec/specs/elasticsearch-security-role/spec.md",
+    "primary_pr_number": 3701
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 4059,
+    "spec_id": "511662b6006374d5",
+    "spec_path": "openspec/specs/elasticsearch-security-role/spec.md",
+    "primary_pr_number": 3701
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2084,
+    "spec_id": "cb2a6f8fc78a8709",
+    "spec_path": "openspec/specs/fleet-integration-policy/spec.md",
+    "primary_pr_number": 4055
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2522,
+    "spec_id": "cb2a6f8fc78a8709",
+    "spec_path": "openspec/specs/fleet-integration-policy/spec.md",
+    "primary_pr_number": 4055
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 2773,
+    "spec_id": "cb2a6f8fc78a8709",
+    "spec_path": "openspec/specs/fleet-integration-policy/spec.md",
+    "primary_pr_number": 4055
+  },
+  {
+    "repo_name": "elastic/terraform-provider-elasticstack",
+    "pr_number": 3145,
+    "spec_id": "cb2a6f8fc78a8709",
+    "spec_path": "openspec/specs/fleet-integration-policy/spec.md",
+    "primary_pr_number": 4055
+  },
+  {
+    "repo_name": "epam/ai-dial-admin-frontend",
+    "pr_number": 2765,
+    "spec_id": "0270f85ec766abe2",
+    "spec_path": "openspec/changes/ef-testcase-details-refactoring-in-analytics-tab-in-run-results-view/specs/progressive-depth-detail-panel/spec.md",
+    "primary_pr_number": 2749
+  },
+  {
+    "repo_name": "epam/ai-dial-admin-frontend",
+    "pr_number": 3269,
+    "spec_id": "7ed1c9693c66c0bb",
+    "spec_path": "openspec/specs/container-variables-row-layout/spec.md",
+    "primary_pr_number": 3366
+  },
+  {
+    "repo_name": "flutter/cocoon",
+    "pr_number": 4977,
+    "spec_id": "46f40464223a34bd",
+    "spec_path": "conductor/archive/get_presubmit_guard_summaries_20260211/spec.md",
+    "primary_pr_number": 4946
+  },
+  {
+    "repo_name": "flutter/cocoon",
+    "pr_number": 5000,
+    "spec_id": "3ca0c343228d4b29",
+    "spec_path": "conductor/archive/public_presubmit_apis_20260226/spec.md",
+    "primary_pr_number": 4960
+  },
+  {
+    "repo_name": "hugr-lab/mssql-extension",
+    "pr_number": 4,
+    "spec_id": "7b3dd318f6e0c59a",
+    "spec_path": "specs/002-duckdb-surface-api/spec.md",
+    "primary_pr_number": 2
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 89,
+    "spec_id": "8b7a8fff114b0713",
+    "spec_path": "openspec/specs/async/spec.md",
+    "primary_pr_number": 101
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 96,
+    "spec_id": "8b7a8fff114b0713",
+    "spec_path": "openspec/specs/async/spec.md",
+    "primary_pr_number": 101
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 187,
+    "spec_id": "8b7a8fff114b0713",
+    "spec_path": "openspec/specs/async/spec.md",
+    "primary_pr_number": 101
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 99,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 100,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 111,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 132,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 143,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 182,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "kniwase/WebComPy",
+    "pr_number": 183,
+    "spec_id": "9f3a4987bc6fd2c7",
+    "spec_path": "openspec/specs/wheel-builder/spec.md",
+    "primary_pr_number": 97
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 7,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 26,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 28,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 42,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 48,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 50,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 62,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 65,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 67,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 69,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 71,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 73,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 82,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 99,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 105,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 111,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 141,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 142,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 154,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 162,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 176,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 179,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 244,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 277,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 302,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 342,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 345,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 351,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 354,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 370,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 378,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 382,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 403,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 408,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 411,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 581,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "liqiongyu/agentpack",
+    "pr_number": 612,
+    "spec_id": "66272ef89e6035fd",
+    "spec_path": "openspec/specs/agentpack/spec.md",
+    "primary_pr_number": 164
+  },
+  {
+    "repo_name": "litara-app/litara",
+    "pr_number": 13,
+    "spec_id": "ff9ddbbc2ddb7611",
+    "spec_path": "openspec/specs/e2e-test-suite/spec.md",
+    "primary_pr_number": 12
+  },
+  {
+    "repo_name": "meshtastic/Meshtastic-Apple",
+    "pr_number": 1963,
+    "spec_id": "f49e05daf0495b10",
+    "spec_path": "specs/003-app-docs-markdown/spec.md",
+    "primary_pr_number": 1720
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 891,
+    "spec_id": "ada2085f4904ef93",
+    "spec_path": ".moai/specs/SPEC-SRS-001/spec.md",
+    "primary_pr_number": 612
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 917,
+    "spec_id": "ada2085f4904ef93",
+    "spec_path": ".moai/specs/SPEC-SRS-001/spec.md",
+    "primary_pr_number": 612
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 937,
+    "spec_id": "ada2085f4904ef93",
+    "spec_path": ".moai/specs/SPEC-SRS-001/spec.md",
+    "primary_pr_number": 612
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 939,
+    "spec_id": "ada2085f4904ef93",
+    "spec_path": ".moai/specs/SPEC-SRS-001/spec.md",
+    "primary_pr_number": 612
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 874,
+    "spec_id": "a04d389d6d6b1d3e",
+    "spec_path": ".moai/specs/SPEC-CI-MULTI-LLM-001/spec.md",
+    "primary_pr_number": 734
+  },
+  {
+    "repo_name": "modu-ai/moai-adk",
+    "pr_number": 866,
+    "spec_id": "777fa6614be4bd67",
+    "spec_path": ".moai/specs/SPEC-STATUS-AUTO-001/spec.md",
+    "primary_pr_number": 735
+  },
+  {
+    "repo_name": "onlineeric/speedy-git-ext",
+    "pr_number": 152,
+    "spec_id": "858e7283216020a1",
+    "spec_path": "specs/047-signing-verification/spec.md",
+    "primary_pr_number": 139
+  },
+  {
+    "repo_name": "pmndrs/react-spring",
+    "pr_number": 2427,
+    "spec_id": "1c665aabab967962",
+    "spec_path": "specs/002-vitest-browser-migration/spec.md",
+    "primary_pr_number": 2424
+  },
+  {
+    "repo_name": "smart-mcp-proxy/mcpproxy-go",
+    "pr_number": 753,
+    "spec_id": "e6eabc8806dc5b51",
+    "spec_path": "specs/033-typescript-code-execution/spec.md",
+    "primary_pr_number": 331
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 96,
+    "spec_id": "32fe5b74abd7d6a0",
+    "spec_path": "openspec/specs/clearurls/spec.md",
+    "primary_pr_number": 131
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 205,
+    "spec_id": "32fe5b74abd7d6a0",
+    "spec_path": "openspec/specs/clearurls/spec.md",
+    "primary_pr_number": 131
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 176,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 189,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 224,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 317,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 343,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 371,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 424,
+    "spec_id": "81ed9dc61cbe8a0c",
+    "spec_path": "openspec/specs/navigation/spec.md",
+    "primary_pr_number": 178
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 122,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 213,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 214,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 216,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 217,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 351,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 469,
+    "spec_id": "fc32842013067062",
+    "spec_path": "openspec/specs/user-scripts/spec.md",
+    "primary_pr_number": 187
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 203,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 386,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 402,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 409,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 444,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 456,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 458,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 460,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 470,
+    "spec_id": "21fe75d5aefa03d0",
+    "spec_path": "openspec/specs/fullscreen-mode/spec.md",
+    "primary_pr_number": 196
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 123,
+    "spec_id": "ad3b6c67cb4eea3a",
+    "spec_path": "openspec/specs/localcdn/spec.md",
+    "primary_pr_number": 208
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 283,
+    "spec_id": "ad3b6c67cb4eea3a",
+    "spec_path": "openspec/specs/localcdn/spec.md",
+    "primary_pr_number": 208
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 148,
+    "spec_id": "ce0bf0967d9299d4",
+    "spec_path": "openspec/specs/configurable-suggested-sites/spec.md",
+    "primary_pr_number": 223
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 58,
+    "spec_id": "d83074a285f6ca40",
+    "spec_path": "openspec/specs/proxy/spec.md",
+    "primary_pr_number": 249
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 60,
+    "spec_id": "d83074a285f6ca40",
+    "spec_path": "openspec/specs/proxy/spec.md",
+    "primary_pr_number": 249
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 260,
+    "spec_id": "d83074a285f6ca40",
+    "spec_path": "openspec/specs/proxy/spec.md",
+    "primary_pr_number": 249
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 272,
+    "spec_id": "d83074a285f6ca40",
+    "spec_path": "openspec/specs/proxy/spec.md",
+    "primary_pr_number": 249
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 360,
+    "spec_id": "48cabd3d1db6b70b",
+    "spec_path": "openspec/specs/per-site-containers/spec.md",
+    "primary_pr_number": 262
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 263,
+    "spec_id": "d94088da64fd958b",
+    "spec_path": "openspec/specs/js-shim-tests/spec.md",
+    "primary_pr_number": 270
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 104,
+    "spec_id": "b060d8d4dbb0575c",
+    "spec_path": "openspec/specs/content-blocker/spec.md",
+    "primary_pr_number": 315
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 110,
+    "spec_id": "b060d8d4dbb0575c",
+    "spec_path": "openspec/specs/content-blocker/spec.md",
+    "primary_pr_number": 315
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 211,
+    "spec_id": "b060d8d4dbb0575c",
+    "spec_path": "openspec/specs/content-blocker/spec.md",
+    "primary_pr_number": 315
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 350,
+    "spec_id": "b060d8d4dbb0575c",
+    "spec_path": "openspec/specs/content-blocker/spec.md",
+    "primary_pr_number": 315
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 382,
+    "spec_id": "b060d8d4dbb0575c",
+    "spec_path": "openspec/specs/content-blocker/spec.md",
+    "primary_pr_number": 315
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 258,
+    "spec_id": "3cc28d72a26d1df4",
+    "spec_path": "openspec/specs/ios-universal-link-bypass/spec.md",
+    "primary_pr_number": 362
+  },
+  {
+    "repo_name": "theoden8/webspace_app",
+    "pr_number": 474,
+    "spec_id": "f4bae37134af3fb3",
+    "spec_path": "openspec/specs/kiosk-mode/spec.md",
+    "primary_pr_number": 454
+  }
+]

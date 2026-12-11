@@ -1,0 +1,3729 @@
+{
+  "0verL1nk/PaperSage#26": {
+    "spec_id": "cce4fcf39424265e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Azure/go-workflow#76": {
+    "spec_id": "8889def2014c9f77",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Badminton-Apps/badman#998": {
+    "spec_id": "0ea66a02ae3de584",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Badminton-Apps/badman#1001": {
+    "spec_id": "2f60ea1ba1894647",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Badminton-Apps/badman#890": {
+    "spec_id": "32545e4f75978422",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Badminton-Apps/badman#903": {
+    "spec_id": "32545e4f75978422",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "Badminton-Apps/badman#952": {
+    "spec_id": "a52861a91f316e6f",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Badminton-Apps/badman#900": {
+    "spec_id": "cddcca030ec3ed3e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#132": {
+    "spec_id": "0b1f8f1335547e3d",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#73": {
+    "spec_id": "108dc7dfef7dda76",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#202": {
+    "spec_id": "1fa6b32aedb0e8d6",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#131": {
+    "spec_id": "25ba5faafd7242a5",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#251": {
+    "spec_id": "2831649415b2f27f",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#236": {
+    "spec_id": "315a6fea1de11d58",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#176": {
+    "spec_id": "49bbfda2f346d456",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#214": {
+    "spec_id": "4a738168bb717b4e",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#263": {
+    "spec_id": "4d9ec5830e460790",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#179": {
+    "spec_id": "4f049c445819e692",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#208": {
+    "spec_id": "624a861dbd1283cc",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#74": {
+    "spec_id": "66054c247ffca18b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#134": {
+    "spec_id": "7a805ab2e36524bb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#228": {
+    "spec_id": "7a805ab2e36524bb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#120": {
+    "spec_id": "96f4697a3c300648",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#211": {
+    "spec_id": "9c1014f22d7906a3",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#183": {
+    "spec_id": "9c696add2ef6e4d9",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#181": {
+    "spec_id": "9f85b04b039f603d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#135": {
+    "spec_id": "bee5d384db102bcd",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#124": {
+    "spec_id": "d23540afd902acac",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#163": {
+    "spec_id": "d4a9bf61a416091d",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#206": {
+    "spec_id": "d5fea52444ecffb1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#47": {
+    "spec_id": "e896a07fc461f366",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#224": {
+    "spec_id": "ee997ea223a0d728",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Codagent-AI/agent-validator#8": {
+    "spec_id": "4c0b8e92213ab2d8",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Codagent-AI/agent-validator#9": {
+    "spec_id": "9ce969cc4256c6b3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "DIGI-UW/OpenELIS-Global-2#2466": {
+    "spec_id": "5f16f24c8467c4d6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Doragd/Algorithm-Practice-in-Industry#85": {
+    "spec_id": "987c879d6f05b619",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Fission-AI/OpenSpec#411": {
+    "spec_id": "072c2141ef44b379",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Fission-AI/OpenSpec#414": {
+    "spec_id": "09da65bd44bb6209",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Fission-AI/OpenSpec#377": {
+    "spec_id": "7e1ed70fe0d5fda0",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Fission-AI/OpenSpec#1054": {
+    "spec_id": "811b1eefc903549c",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Fission-AI/OpenSpec#408": {
+    "spec_id": "fb790bb1031e60c3",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Flopsstuff/ksef-client-ts#4": {
+    "spec_id": "fa6ff64a0d5e07f6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Flopsstuff/ksef-client-ts#3": {
+    "spec_id": "fa6ff64a0d5e07f6",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "Gentleman-Programming/engram#287": {
+    "spec_id": "a24a9512e7f44d4f",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Gentleman-Programming/gentle-ai#803": {
+    "spec_id": "9147695bd37d4304",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Gentleman-Programming/gentle-ai#737": {
+    "spec_id": "a687f60d47ee3f1c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "HamedMP/matrix-os#78": {
+    "spec_id": "1509afbbfd0815e2",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "HamedMP/matrix-os#663": {
+    "spec_id": "3a03bc00e4c372c0",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "HamedMP/matrix-os#21": {
+    "spec_id": "9d011026cfb7a879",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "HamedMP/matrix-os#12": {
+    "spec_id": "a6f636db0d3f5c0a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "HamedMP/matrix-os#183": {
+    "spec_id": "cc4100123cc261c2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Larusso/unity-version-manager#452": {
+    "spec_id": "b51dfcf4fe5e27c9",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Larusso/unity-version-manager#451": {
+    "spec_id": "bcef843510603b4f",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "MrPowers/chispa#172": {
+    "spec_id": "e231869b7b929c24",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Myriad-Dreamin/cosmo#39": {
+    "spec_id": "3f70e6a1b62fe285",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Myriad-Dreamin/cosmo#96": {
+    "spec_id": "54ab26cbb805b263",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/cosmo#80": {
+    "spec_id": "6355be50950bc838",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/cosmo#111": {
+    "spec_id": "6d0b527f4f68d80c",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/cosmo#97": {
+    "spec_id": "7c68a7b44abd9608",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/cosmo#78": {
+    "spec_id": "9738ee1a09f91f94",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/cosmo#43": {
+    "spec_id": "c011e6e3c0c945dc",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Myriad-Dreamin/cosmo#79": {
+    "spec_id": "cca7856146627e38",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/tinymist#2464": {
+    "spec_id": "0c4fc6b69d1c26a9",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/tinymist#2516": {
+    "spec_id": "8cdb87a4dab71a18",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Myriad-Dreamin/tinymist#2505": {
+    "spec_id": "c0463cc6831b71b4",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Myriad-Dreamin/tinymist#2473": {
+    "spec_id": "e0b1b0f9c00d45bc",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "S2thend/cursor-history#6": {
+    "spec_id": "1cbc887fede2b40d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "S2thend/cursor-history#23": {
+    "spec_id": "8a4a98eb9fc8c235",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "S2thend/cursor-history#11": {
+    "spec_id": "b54e8ce4a876b9e7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "S2thend/cursor-history#15": {
+    "spec_id": "cc891f1a25560348",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "S2thend/cursor-history#3": {
+    "spec_id": "eb9a4b62eea2d48d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Shen-Ming-Hong/singular-blockly#75": {
+    "spec_id": "015cbc50e56eb977",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Shen-Ming-Hong/singular-blockly#78": {
+    "spec_id": "9f2abb87956786c3",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Shen-Ming-Hong/singular-blockly#77": {
+    "spec_id": "a9723fd231c5f600",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Shen-Ming-Hong/singular-blockly#92": {
+    "spec_id": "af48844a96c2c96b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Shen-Ming-Hong/singular-blockly#84": {
+    "spec_id": "da387208739543b7",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Soju06/codex-lb#80": {
+    "spec_id": "0b334a4a1872bffe",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1062": {
+    "spec_id": "11a397ccd91de63a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1052": {
+    "spec_id": "14b82fadfd27ce2c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#854": {
+    "spec_id": "2364cc96ee7ee45d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1060": {
+    "spec_id": "2364cc96ee7ee45d",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "Soju06/codex-lb#1121": {
+    "spec_id": "2ae3a6c50c972246",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#900": {
+    "spec_id": "546a6348d8ae2b3e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#74": {
+    "spec_id": "67f129202305f7ba",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1038": {
+    "spec_id": "81e9804bd7e29ae9",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1034": {
+    "spec_id": "8be8c066378422a2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1064": {
+    "spec_id": "9aa28906185ded1b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1089": {
+    "spec_id": "c0c21f9506ffdb32",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1030": {
+    "spec_id": "e2c8277d13c7a05d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Soju06/codex-lb#1148": {
+    "spec_id": "ffb88739ded27808",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Splode/pomotroid#382": {
+    "spec_id": "513a9e7f2cffce1e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Splode/pomotroid#343": {
+    "spec_id": "d12e0b9bbbfcea34",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "Splode/pomotroid#396": {
+    "spec_id": "d12e0b9bbbfcea34",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "Tencent-TDS/KuiklyUI#1286": {
+    "spec_id": "17b71096b8277853",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "The-AI-Alliance/cube-harness#400": {
+    "spec_id": "504dc05eebe9e3f5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "The-AI-Alliance/cube-harness#297": {
+    "spec_id": "504dc05eebe9e3f5",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "The-AI-Alliance/cube-harness#366": {
+    "spec_id": "504dc05eebe9e3f5",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#491": {
+    "spec_id": "504dc05eebe9e3f5",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#437": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "The-AI-Alliance/cube-harness#404": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#408": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#414": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#416": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#417": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#419": {
+    "spec_id": "7ea0e7c990e66588",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "The-AI-Alliance/cube-harness#454": {
+    "spec_id": "af842c399a3fa2e9",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "The-AI-Alliance/cube-harness#365": {
+    "spec_id": "af842c399a3fa2e9",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#383": {
+    "spec_id": "b80a997402aade65",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "The-AI-Alliance/cube-harness#304": {
+    "spec_id": "b80a997402aade65",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#377": {
+    "spec_id": "b80a997402aade65",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "The-AI-Alliance/cube-harness#478": {
+    "spec_id": "b80a997402aade65",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "UseJunior/safe-docx#485": {
+    "spec_id": "48fc57a70506624b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "UseJunior/safe-docx#468": {
+    "spec_id": "a24e187a2c897cfb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "UseJunior/safe-docx#419": {
+    "spec_id": "a24e187a2c897cfb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "UseJunior/safe-docx#513": {
+    "spec_id": "a24e187a2c897cfb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "UseJunior/safe-docx#535": {
+    "spec_id": "edd526543dd0c6ad",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "VimCommando/kibana-object-manager#11": {
+    "spec_id": "5284fb0b5db11739",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "VisActor/VChart#4521": {
+    "spec_id": "b7dfdb267a3a9c0d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Yourdaylight/stock_datasource#89": {
+    "spec_id": "0280192d23fed0bf",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Yourdaylight/stock_datasource#124": {
+    "spec_id": "47949ac3cb335242",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Yourdaylight/stock_datasource#84": {
+    "spec_id": "4e029602f4b0901e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "Yourdaylight/stock_datasource#45": {
+    "spec_id": "d445c2c991166b15",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "adibendahan/SimplyFilterSMS-iOS#28": {
+    "spec_id": "75e0351073545906",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "adibendahan/SimplyFilterSMS-iOS#30": {
+    "spec_id": "aa8a718e71761c0a",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alfredoperez/speckit-companion#398": {
+    "spec_id": "0f8a4f2a3c8ed396",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#69": {
+    "spec_id": "2d5ae0f2aaca99e8",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#165": {
+    "spec_id": "42dfc0235aa3f3fd",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#242": {
+    "spec_id": "4f85d1df5dad74be",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#209": {
+    "spec_id": "50d6c283f892e130",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#35": {
+    "spec_id": "624a34610d6a31d3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#350": {
+    "spec_id": "71d835a6f30f6386",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#262": {
+    "spec_id": "8280d28cbabf7b9e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#279": {
+    "spec_id": "99631ee1cd4513b0",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#386": {
+    "spec_id": "ad05cef695d0ff95",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#52": {
+    "spec_id": "b3ed3b48ee603295",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#205": {
+    "spec_id": "d9200ec759cb820a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#373": {
+    "spec_id": "e4f15ae0e99a7493",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#343": {
+    "spec_id": "eaededf040e9c157",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alfredoperez/speckit-companion#200": {
+    "spec_id": "f19d1850148cad87",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alibaba/druid#6606": {
+    "spec_id": "830649ad71bf7294",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alibaba/druid#6602": {
+    "spec_id": "830649ad71bf7294",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "alibaba/druid#6607": {
+    "spec_id": "830649ad71bf7294",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "alibaba/druid#6645": {
+    "spec_id": "830649ad71bf7294",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "alkem-io/client-web#9854": {
+    "spec_id": "0a3d0c41c1263813",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alkem-io/client-web#9398": {
+    "spec_id": "14f47d2d41dd1af4",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9670": {
+    "spec_id": "2bbd3b5b59a5883f",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9508": {
+    "spec_id": "5b6282715d8c1b8a",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9813": {
+    "spec_id": "6cd1dc2895a7569b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9502": {
+    "spec_id": "8aa5cf2f15fe427c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alkem-io/client-web#9470": {
+    "spec_id": "b6cfc2028d72ae49",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alkem-io/client-web#9744": {
+    "spec_id": "c4402f42a7ae5a77",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9499": {
+    "spec_id": "dd690db4b0baa343",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/client-web#9227": {
+    "spec_id": "dfc91e953a8867f4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alkem-io/server#6066": {
+    "spec_id": "138212de0aba8fd8",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/server#5855": {
+    "spec_id": "f4dbd85869a48989",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "alkem-io/server#5471": {
+    "spec_id": "f6e77bafd5be2745",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "alkem-io/server#5539": {
+    "spec_id": "f6e77bafd5be2745",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "arabold/docs-mcp-server#430": {
+    "spec_id": "f5715dd27749c01d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "archmaxai/archmax#69": {
+    "spec_id": "628ce9bb941e1d47",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "archmaxai/archmax#16": {
+    "spec_id": "dc16a0f75f0c4eca",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "aserowy/yeet#273": {
+    "spec_id": "268769aa336ec0de",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "aserowy/yeet#265": {
+    "spec_id": "6bb4db7b4413f99c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "atilladeniz/Kubeli#122": {
+    "spec_id": "2f12652f893a7fd8",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "atilladeniz/Kubeli#151": {
+    "spec_id": "9798a913a5e89be4",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "atman-33/openspec-for-copilot#14": {
+    "spec_id": "4b000db9487822b2",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "aucontraire/echomine#12": {
+    "spec_id": "42297023a4314302",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "aucontraire/echomine#11": {
+    "spec_id": "457402f89c632352",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "automateyournetwork/netclaw#77": {
+    "spec_id": "18e39f46fb84b3a5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "automateyournetwork/netclaw#59": {
+    "spec_id": "70a7f9aa8b1c8eed",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "baizhiheizi/quill#1831": {
+    "spec_id": "c13b87f8e0ba2a2c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "bitovi/cascade-mcp#99": {
+    "spec_id": "2afa9f074b46e686",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "bug-ops/zeph#2862": {
+    "spec_id": "41c2b243e7bdf6e7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "bug-ops/zeph#2882": {
+    "spec_id": "41c2b243e7bdf6e7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "bug-ops/zeph#4871": {
+    "spec_id": "41c2b243e7bdf6e7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "chhuax/praxis-devos#96": {
+    "spec_id": "7bde967a18e8356c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "clay-good/OpenLore#162": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "clay-good/OpenLore#9": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "clay-good/OpenLore#17": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#56": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#79": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#109": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#111": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#112": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#113": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#117": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#135": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#146": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#149": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#151": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#152": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#153": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#155": {
+    "spec_id": "7602b87190466c48",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "clay-good/OpenLore#160": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#161": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#163": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#167": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#168": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#178": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#183": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#185": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#189": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "clay-good/OpenLore#212": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#218": {
+    "spec_id": "3a5cac6c096ba8ac",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#191": {
+    "spec_id": "9e80c24736184a79",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "clay-good/OpenLore#190": {
+    "spec_id": "9e80c24736184a79",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "clay-good/OpenLore#73": {
+    "spec_id": "aa6c83702ce076b2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "clay-good/OpenLore#51": {
+    "spec_id": "aa6c83702ce076b2",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "cnoe-io/ai-platform-engineering#1017": {
+    "spec_id": "ff8f304e39acd13a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#28": {
+    "spec_id": "1b2f10b23c431697",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#187": {
+    "spec_id": "1b6af280a08995d5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#32": {
+    "spec_id": "40551b3e2911be67",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#40": {
+    "spec_id": "4b026de3597697e2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#46": {
+    "spec_id": "4b026de3597697e2",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "codeready-toolchain/claw-operator#75": {
+    "spec_id": "4b026de3597697e2",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "codeready-toolchain/claw-operator#21": {
+    "spec_id": "765f8a8170ace454",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#27": {
+    "spec_id": "921cd8c8a021de66",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#107": {
+    "spec_id": "cadeeeb015f6cfba",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#186": {
+    "spec_id": "d568705c17e11c4a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#13": {
+    "spec_id": "d98676843a9d9938",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "codeready-toolchain/claw-operator#44": {
+    "spec_id": "d98676843a9d9938",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "complytime/complyctl#540": {
+    "spec_id": "55b0d386454628fc",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "complytime/complyctl#496": {
+    "spec_id": "93543deadffb574b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "complytime/complyctl#497": {
+    "spec_id": "b387cb152fa87c00",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "daemonicai/dmon-core#4": {
+    "spec_id": "83e9ca6d6d6b0339",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "daemonicai/dmon-core#18": {
+    "spec_id": "91239c7a057f8bb2",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "daemonicai/dmon-core#6": {
+    "spec_id": "a819835027f62818",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "daemonicai/dmon-core#64": {
+    "spec_id": "afb37698a2a7c161",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "davidmatousek/tachi#249": {
+    "spec_id": "14de7670fcbd7d6a",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "davidmatousek/tachi#283": {
+    "spec_id": "2afe5a3fa8deb55b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "davidmatousek/tachi#122": {
+    "spec_id": "3d43fd26e3b2e43c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "davidmatousek/tachi#207": {
+    "spec_id": "57e8956c2c38e9e5",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "davidmatousek/tachi#339": {
+    "spec_id": "81ec799fa4ef13b2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "davidmatousek/tachi#96": {
+    "spec_id": "a31628903a6dc01a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "davidmatousek/tachi#351": {
+    "spec_id": "bfac7c65e488e5dc",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "davidmatousek/tachi#72": {
+    "spec_id": "cd2f17ca19743e97",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dcramer/peated#458": {
+    "spec_id": "13b676c9f84f3d07",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dcramer/peated#467": {
+    "spec_id": "217ca49942226a8d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dcramer/peated#448": {
+    "spec_id": "4e645c4e72de73a1",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "debpalash/OmniVoice-Studio#137": {
+    "spec_id": "d0c2bf70d140fe98",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dotnetfactory/fluid-calendar#208": {
+    "spec_id": "33389909fe12512d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dotnetfactory/fluid-calendar#214": {
+    "spec_id": "915af3a88a2996d6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dotnetfactory/fluid-calendar#190": {
+    "spec_id": "e9a47dd1934826fb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dotnetfactory/fluid-calendar#188": {
+    "spec_id": "f9a124a57c822efc",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dynatrace-oss/dtwiz#5": {
+    "spec_id": "e17be1f141f352fa",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "dynatrace-oss/dtwiz#11": {
+    "spec_id": "f520157c9c5d86dc",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/esdiag#297": {
+    "spec_id": "e3f2c49908a63d37",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3276": {
+    "spec_id": "062d9fad9bae1003",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2599": {
+    "spec_id": "075fa2ffcd812e6f",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3365": {
+    "spec_id": "18995a7db48abdcb",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2703": {
+    "spec_id": "25c7828166bc29ba",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2086": {
+    "spec_id": "25c7828166bc29ba",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2262": {
+    "spec_id": "25c7828166bc29ba",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#3937": {
+    "spec_id": "25c7828166bc29ba",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3078": {
+    "spec_id": "2d708a8a85cb75b1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2299": {
+    "spec_id": "2f7fd64cbac4d0df",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2963": {
+    "spec_id": "42073bf3d589581e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#1963": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#3009": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#3014": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#3023": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3175": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3998": {
+    "spec_id": "42073bf3d589581e",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3084": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2567": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2695": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2713": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2985": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3061": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3592": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3607": {
+    "spec_id": "4595e8362c4ae3db",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3360": {
+    "spec_id": "4ea459d6d1468b01",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3701": {
+    "spec_id": "511662b6006374d5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2160": {
+    "spec_id": "511662b6006374d5",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2633": {
+    "spec_id": "511662b6006374d5",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2847": {
+    "spec_id": "511662b6006374d5",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#4059": {
+    "spec_id": "511662b6006374d5",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3914": {
+    "spec_id": "69b2908b8ac0cc03",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3072": {
+    "spec_id": "75f5176e92ce1754",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2515": {
+    "spec_id": "8aac3de456b5bd25",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2323": {
+    "spec_id": "99338a9660345efe",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3529": {
+    "spec_id": "ab6f03072741a51b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#3121": {
+    "spec_id": "c0c6375db9af6697",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2112": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2043": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#2321": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2542": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#2589": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2851": {
+    "spec_id": "c7875627190dd5d3",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#4055": {
+    "spec_id": "cb2a6f8fc78a8709",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2084": {
+    "spec_id": "cb2a6f8fc78a8709",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#2522": {
+    "spec_id": "cb2a6f8fc78a8709",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2773": {
+    "spec_id": "cb2a6f8fc78a8709",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#3145": {
+    "spec_id": "cb2a6f8fc78a8709",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "elastic/terraform-provider-elasticstack#2293": {
+    "spec_id": "e6e07075bda05c15",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "elastic/terraform-provider-elasticstack#2127": {
+    "spec_id": "e6e07075bda05c15",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "elastic/terraform-provider-elasticstack#4062": {
+    "spec_id": "ea67e569b45cc20c",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elastic/terraform-provider-elasticstack#2328": {
+    "spec_id": "eb6667fa1c7e59ca",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elsa-workflows/elsa-core#7353": {
+    "spec_id": "08b7decaad1a5904",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elsa-workflows/elsa-studio#810": {
+    "spec_id": "11c83f4e2cdf1275",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "elsa-workflows/elsa-studio#822": {
+    "spec_id": "b20031aa5766724f",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2749": {
+    "spec_id": "0270f85ec766abe2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2765": {
+    "spec_id": "0270f85ec766abe2",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "epam/ai-dial-admin-frontend#3306": {
+    "spec_id": "06fe39eaeda16fa7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3149": {
+    "spec_id": "0a259ab8c1970b16",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3815": {
+    "spec_id": "19e128e7864fae2e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2537": {
+    "spec_id": "32df744bb599025e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2635": {
+    "spec_id": "40726ebc2e251013",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2977": {
+    "spec_id": "4752477aa1fb5207",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2987": {
+    "spec_id": "4f9a3cbb8f59becc",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3794": {
+    "spec_id": "5faa3b7255d57fa7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3379": {
+    "spec_id": "6ae5dcc5dc31af07",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3366": {
+    "spec_id": "7ed1c9693c66c0bb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3269": {
+    "spec_id": "7ed1c9693c66c0bb",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "epam/ai-dial-admin-frontend#3349": {
+    "spec_id": "9c4bb089ff349e22",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3399": {
+    "spec_id": "aba0243fafd67c38",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2433": {
+    "spec_id": "b9a3038d932fc780",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#2938": {
+    "spec_id": "cee4f879b28e0453",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3272": {
+    "spec_id": "f294ed244d53eeb9",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3431": {
+    "spec_id": "f77b8b1b36cf7a6b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-admin-frontend#3065": {
+    "spec_id": "f77b8b1b36cf7a6b",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "epam/ai-dial-chat#7018": {
+    "spec_id": "2569e2deec42f71d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "epam/ai-dial-chat#6990": {
+    "spec_id": "71ee51adb7c295b4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "exasol/exasol-personal#153": {
+    "spec_id": "0e6ecff4822db620",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "exasol/exasol-personal#181": {
+    "spec_id": "2cf0e414f77bc2cb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "flutter/cocoon#4960": {
+    "spec_id": "3ca0c343228d4b29",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "flutter/cocoon#5000": {
+    "spec_id": "3ca0c343228d4b29",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "flutter/cocoon#4946": {
+    "spec_id": "46f40464223a34bd",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "flutter/cocoon#4977": {
+    "spec_id": "46f40464223a34bd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "fselich/dossier#7": {
+    "spec_id": "5521496888071ed6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#236": {
+    "spec_id": "02f098fc556c46f2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#251": {
+    "spec_id": "06b8e7ca16883e34",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#238": {
+    "spec_id": "2f7e605fc58f569e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#138": {
+    "spec_id": "7ceee982269033bb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#320": {
+    "spec_id": "9411499d01ce782f",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#266": {
+    "spec_id": "a05ac80137ff2feb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "gitstore-dev/GitStore#313": {
+    "spec_id": "eed72ff409ecfc80",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "halo-dev/halo#10129": {
+    "spec_id": "df3c7b7d15ccf823",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/airport-go#5": {
+    "spec_id": "8fc75ff2fe077458",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/airport-go#1": {
+    "spec_id": "98f61d2f4eb580ea",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/airport-go#2": {
+    "spec_id": "a2a4950bfd414fea",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/airport-go#4": {
+    "spec_id": "f8bffbd15c22e9b8",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#6": {
+    "spec_id": "30eee1cbc189aefb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#40": {
+    "spec_id": "47c92e88812c01b7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#70": {
+    "spec_id": "5959b0891fe357bc",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#79": {
+    "spec_id": "75276de6e609d7b6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#2": {
+    "spec_id": "7b3dd318f6e0c59a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#4": {
+    "spec_id": "7b3dd318f6e0c59a",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "hugr-lab/mssql-extension#76": {
+    "spec_id": "8ff1d6a25d72eebe",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#42": {
+    "spec_id": "930ecbcfcc0370df",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#47": {
+    "spec_id": "a317fdc4badb866a",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "hugr-lab/mssql-extension#17": {
+    "spec_id": "a4d765551b9ac687",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#8": {
+    "spec_id": "ae736758d42a0724",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#72": {
+    "spec_id": "c422e9597d9aa780",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#33": {
+    "spec_id": "c86bb7e7f519ff4d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#50": {
+    "spec_id": "cb87575587ac69f6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "hugr-lab/mssql-extension#51": {
+    "spec_id": "fb3354e49e6c933e",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "inference-sim/inference-sim#881": {
+    "spec_id": "fa533106466c65b4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "inventage-ai/asylum#31": {
+    "spec_id": "0fe4e61237c88df5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "inventage-ai/asylum#25": {
+    "spec_id": "a074661ca79fed8c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "jaxxstorm/tscli#85": {
+    "spec_id": "1a0ba9f126642428",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "jcfischer/supertag-cli#9": {
+    "spec_id": "3d751e197d4dac2c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "jcfischer/supertag-cli#18": {
+    "spec_id": "c573986e809103e2",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "jcfischer/supertag-cli#21": {
+    "spec_id": "d53d6b0f6c2e84a0",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "jcfischer/supertag-cli#1": {
+    "spec_id": "eb8b72257a2c53e3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "jlawyerorg/j-lawyer-org#3311": {
+    "spec_id": "7d6abce61e467709",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "jlawyerorg/j-lawyer-org#3476": {
+    "spec_id": "e63bc57e08237827",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1318": {
+    "spec_id": "002b256cbe1cc743",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1380": {
+    "spec_id": "0ef8d61328214eee",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kalbasit/ncps#1316": {
+    "spec_id": "43357fd22d2238c2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1240": {
+    "spec_id": "528e9e47ef5ce52b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1331": {
+    "spec_id": "6992d74414925673",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1301": {
+    "spec_id": "8604fb9d2dd37412",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kalbasit/ncps#1376": {
+    "spec_id": "d3fd9cf2a74e311b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kalbasit/ncps#1427": {
+    "spec_id": "d94b05a06ea8ade0",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kiaquila/dreamboard#8": {
+    "spec_id": "e0680df494541c40",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kiaquila/unicorn-hub#6": {
+    "spec_id": "f3e5eef5a3751cc7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kniwase/WebComPy#122": {
+    "spec_id": "17673a4b27b75be1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#133": {
+    "spec_id": "198a675c725f02fa",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#157": {
+    "spec_id": "1b010a1a59f38efe",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#156": {
+    "spec_id": "3208efd8e8882f60",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#195": {
+    "spec_id": "3863d6efb301aefa",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kniwase/WebComPy#170": {
+    "spec_id": "49f50878395b5eed",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#189": {
+    "spec_id": "6217f22f83d4f92b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#158": {
+    "spec_id": "6b7d9d7c501c45a3",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#163": {
+    "spec_id": "6e638efb6254f211",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#194": {
+    "spec_id": "7bee31c2aa248b86",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#114": {
+    "spec_id": "887d4539dea16af0",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#159": {
+    "spec_id": "891c3f3e74f0dcda",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kniwase/WebComPy#101": {
+    "spec_id": "8b7a8fff114b0713",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kniwase/WebComPy#89": {
+    "spec_id": "8b7a8fff114b0713",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#96": {
+    "spec_id": "8b7a8fff114b0713",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#187": {
+    "spec_id": "8b7a8fff114b0713",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#135": {
+    "spec_id": "8fa7bc38ee60a2db",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#136": {
+    "spec_id": "91d1df8b25d73799",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#117": {
+    "spec_id": "98b2175b7194bd9a",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#97": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "kniwase/WebComPy#99": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "kniwase/WebComPy#100": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#111": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#132": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#143": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#182": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#183": {
+    "spec_id": "9f3a4987bc6fd2c7",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "kniwase/WebComPy#171": {
+    "spec_id": "a42ed0dbed850853",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#149": {
+    "spec_id": "a4cbd9940a7e8ae1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#145": {
+    "spec_id": "a9e0b3bdfe0adf77",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#186": {
+    "spec_id": "d365ed18987e6158",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#134": {
+    "spec_id": "e4996d4ad8c8b2be",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#192": {
+    "spec_id": "f43b64cf6a1f6b44",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kniwase/WebComPy#129": {
+    "spec_id": "f6a7bc2bc1a72909",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "kusari-oss/darnit#285": {
+    "spec_id": "add9474c521824a5",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "liqiongyu/agentpack#164": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "liqiongyu/agentpack#7": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#26": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#28": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#42": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#48": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#50": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#62": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#65": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#67": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#69": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#71": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#73": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#82": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#99": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#105": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#111": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#141": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#142": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#154": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#162": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#176": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#179": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#244": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#277": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#302": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#342": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#345": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#351": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#354": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#370": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#378": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#382": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#403": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#408": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#411": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#581": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "liqiongyu/agentpack#612": {
+    "spec_id": "66272ef89e6035fd",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "litara-app/litara#24": {
+    "spec_id": "cf652caaa68e95b4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "litara-app/litara#12": {
+    "spec_id": "ff9ddbbc2ddb7611",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "litara-app/litara#13": {
+    "spec_id": "ff9ddbbc2ddb7611",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "llama-farm/llamafarm#772": {
+    "spec_id": "8a425a8f36c9cbb4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "local-web-services/local-web-services#66": {
+    "spec_id": "47c3160723f3e15e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "localstack/lstk#328": {
+    "spec_id": "95055c4bf6d055ec",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "mckinsey/agents-at-scale-ark#1321": {
+    "spec_id": "7153cdd3a783e929",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "mckinsey/agents-at-scale-ark#1972": {
+    "spec_id": "82c599bec7f0d36d",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "mckinsey/agents-at-scale-marketplace#192": {
+    "spec_id": "7ae4a89fdf20c87f",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "memorysaver/looplia-core#42": {
+    "spec_id": "3f64be92ced6c41b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "memorysaver/looplia-core#39": {
+    "spec_id": "b3d54381f2e85a3e",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "meshtastic/Meshtastic-Apple#1720": {
+    "spec_id": "f49e05daf0495b10",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "meshtastic/Meshtastic-Apple#1963": {
+    "spec_id": "f49e05daf0495b10",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#1050": {
+    "spec_id": "07febbfcce2a1b2e",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "modu-ai/moai-adk#735": {
+    "spec_id": "777fa6614be4bd67",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "modu-ai/moai-adk#866": {
+    "spec_id": "777fa6614be4bd67",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#734": {
+    "spec_id": "a04d389d6d6b1d3e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "modu-ai/moai-adk#874": {
+    "spec_id": "a04d389d6d6b1d3e",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#737": {
+    "spec_id": "a28ce09b0c93848d",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "modu-ai/moai-adk#612": {
+    "spec_id": "ada2085f4904ef93",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "modu-ai/moai-adk#891": {
+    "spec_id": "ada2085f4904ef93",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#917": {
+    "spec_id": "ada2085f4904ef93",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#937": {
+    "spec_id": "ada2085f4904ef93",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#939": {
+    "spec_id": "ada2085f4904ef93",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "modu-ai/moai-adk#1048": {
+    "spec_id": "d15367fbe93a2fa7",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "mohsenoid/CertHunter#24": {
+    "spec_id": "bb6641e2efe7da66",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "nanorepublica/django-deadcode#16": {
+    "spec_id": "bc6b85482868e70e",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "netclaw-dev/netclaw#1044": {
+    "spec_id": "f596e115af6710eb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "netclaw-dev/netclaw#587": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#617": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "netclaw-dev/netclaw#695": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "netclaw-dev/netclaw#780": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#794": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#923": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#932": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#952": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#962": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1011": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1071": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1325": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1332": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1380": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1388": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "netclaw-dev/netclaw#1407": {
+    "spec_id": "f596e115af6710eb",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "onlineeric/speedy-git-ext#139": {
+    "spec_id": "858e7283216020a1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "onlineeric/speedy-git-ext#152": {
+    "spec_id": "858e7283216020a1",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "pmcfadin/cqlite#2169": {
+    "spec_id": "520bce596a118fe0",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "pmndrs/react-spring#2424": {
+    "spec_id": "1c665aabab967962",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "pmndrs/react-spring#2427": {
+    "spec_id": "1c665aabab967962",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "qixing-jk/all-api-hub#625": {
+    "spec_id": "1bea0f210fa7f1f3",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#642": {
+    "spec_id": "24da6618f69bc897",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#658": {
+    "spec_id": "523b3b06a3c41358",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#593": {
+    "spec_id": "6c3b9533daf6fe46",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#774": {
+    "spec_id": "6e6530842604bc96",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#497": {
+    "spec_id": "763ad723d094a7eb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#392": {
+    "spec_id": "8395185d2420d693",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#491": {
+    "spec_id": "83de1409f5b80ef4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#585": {
+    "spec_id": "8db2dbbf55b3d01c",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#408": {
+    "spec_id": "ac3c5a1072ecaf7d",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#484": {
+    "spec_id": "c327008490acf769",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "qixing-jk/all-api-hub#635": {
+    "spec_id": "c9cfe2b0c454be14",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "qixing-jk/all-api-hub#443": {
+    "spec_id": "cfd514689f16daaf",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "reason-healthcare/rh#30": {
+    "spec_id": "04b005fbb7640254",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "reason-healthcare/rh#20": {
+    "spec_id": "d4efaaa27acbffc5",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "reason-healthcare/rh#29": {
+    "spec_id": "fed4e7af0cb54b11",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "roblibob/minute#58": {
+    "spec_id": "2c2df7f62f58ac99",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "roblibob/minute#30": {
+    "spec_id": "b696340b66cee243",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "roblibob/minute#54": {
+    "spec_id": "d65f0112c2c51952",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "roblibob/minute#44": {
+    "spec_id": "d7bf40774068ada8",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "runtime-env/runtime-env#566": {
+    "spec_id": "95a97ee32eb7f1e3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "rustyrazorblade/easy-db-lab#693": {
+    "spec_id": "29f735932bebb569",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "rustyrazorblade/easy-db-lab#674": {
+    "spec_id": "b256f9776e074410",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "safe-global/safe-wallet-monorepo#7000": {
+    "spec_id": "b0eb906644f3b335",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "safe-global/safe-wallet-monorepo#7028": {
+    "spec_id": "bf106bfd966cfefa",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "safe-global/safe-wallet-monorepo#6985": {
+    "spec_id": "e6d11c74e4d24de9",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "sbroenne/mcp-windows#5": {
+    "spec_id": "d700c376b3a25c15",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "sett4/chissu-pam#16": {
+    "spec_id": "45324bbf889c9143",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "sett4/chissu-pam#14": {
+    "spec_id": "599771aefc448ce5",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "shep-ai/shep#52": {
+    "spec_id": "2d9da8d0db251606",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "shep-ai/shep#33": {
+    "spec_id": "b4092549ca7a104b",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "smart-mcp-proxy/mcpproxy-go#153": {
+    "spec_id": "14141ef78e1933cf",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#216": {
+    "spec_id": "1b7aa9fbe839e95a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#180": {
+    "spec_id": "357921dcca67d3a2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#170": {
+    "spec_id": "46fc4a1807cb435e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#535": {
+    "spec_id": "4b61fe130c48163b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#220": {
+    "spec_id": "845d9778acc86955",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#706": {
+    "spec_id": "bd7a428cbc49abdf",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#217": {
+    "spec_id": "be503ae3225daeef",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#146": {
+    "spec_id": "c52776f091b19817",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#331": {
+    "spec_id": "e6eabc8806dc5b51",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "smart-mcp-proxy/mcpproxy-go#753": {
+    "spec_id": "e6eabc8806dc5b51",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "smart-mcp-proxy/mcpproxy-go#192": {
+    "spec_id": "f4aeaccf176afbda",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "solana-foundation/explorer#853": {
+    "spec_id": "c4c54a06112c0ceb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "strelov1/freehire#405": {
+    "spec_id": "98929d6696694e2a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "strelov1/freehire#337": {
+    "spec_id": "a03b8afe885910eb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "strelov1/freehire#473": {
+    "spec_id": "b090bb637f0359c4",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "strelov1/freehire#401": {
+    "spec_id": "be6533c1e411d2cb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "strelov1/freehire#3": {
+    "spec_id": "cb601430082d4913",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4060": {
+    "spec_id": "07bdb42e46cda62e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4086": {
+    "spec_id": "0da4151178f36af0",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4268": {
+    "spec_id": "1f7c1495d8d2f84c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4106": {
+    "spec_id": "3838e0925a0f5f26",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4263": {
+    "spec_id": "3c9a8f478b8d61a6",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4050": {
+    "spec_id": "72b2fe0bab568c29",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4065": {
+    "spec_id": "8560c811d56d233a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4066": {
+    "spec_id": "99d5164e494a441c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4062": {
+    "spec_id": "c2d6436bfecd8fcb",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#3877": {
+    "spec_id": "d4d1f6233c4fa761",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#3624": {
+    "spec_id": "d7c22258801e55ce",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#3882": {
+    "spec_id": "de06186ef50ba9d4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4248": {
+    "spec_id": "f38d3ff8becec9a8",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4058": {
+    "spec_id": "f8e7511b696e7e67",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#196": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#203": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#386": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#397": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#402": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#409": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#444": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#456": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#458": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#460": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#470": {
+    "spec_id": "21fe75d5aefa03d0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#131": {
+    "spec_id": "32fe5b74abd7d6a0",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#96": {
+    "spec_id": "32fe5b74abd7d6a0",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#205": {
+    "spec_id": "32fe5b74abd7d6a0",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#362": {
+    "spec_id": "3cc28d72a26d1df4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#258": {
+    "spec_id": "3cc28d72a26d1df4",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#394": {
+    "spec_id": "3cc28d72a26d1df4",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#262": {
+    "spec_id": "48cabd3d1db6b70b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#360": {
+    "spec_id": "48cabd3d1db6b70b",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#178": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#176": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#189": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#224": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#317": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#343": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#371": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#424": {
+    "spec_id": "81ed9dc61cbe8a0c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#71": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#72": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#107": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#186": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#227": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#229": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#250": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#259": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#293": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#451": {
+    "spec_id": "8cd738e6c42f0531",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#208": {
+    "spec_id": "ad3b6c67cb4eea3a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#123": {
+    "spec_id": "ad3b6c67cb4eea3a",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#283": {
+    "spec_id": "ad3b6c67cb4eea3a",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#315": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#104": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#110": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#211": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#350": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#382": {
+    "spec_id": "b060d8d4dbb0575c",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#223": {
+    "spec_id": "ce0bf0967d9299d4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#148": {
+    "spec_id": "ce0bf0967d9299d4",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#404": {
+    "spec_id": "d2608d99cbfb97f4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#304": {
+    "spec_id": "d2608d99cbfb97f4",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#430": {
+    "spec_id": "d2608d99cbfb97f4",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#249": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#58": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#60": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#255": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#260": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#272": {
+    "spec_id": "d83074a285f6ca40",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#270": {
+    "spec_id": "d94088da64fd958b",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#263": {
+    "spec_id": "d94088da64fd958b",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#454": {
+    "spec_id": "f4bae37134af3fb3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#474": {
+    "spec_id": "f4bae37134af3fb3",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#187": {
+    "spec_id": "fc32842013067062",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "theoden8/webspace_app#122": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#213": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#214": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#216": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#217": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "theoden8/webspace_app#351": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "theoden8/webspace_app#469": {
+    "spec_id": "fc32842013067062",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "timcsy/ai-api#14": {
+    "spec_id": "0e6ed8d132ee4bd1",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "timcsy/ai-api#7": {
+    "spec_id": "179804ba545a7b88",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "timcsy/ai-api#78": {
+    "spec_id": "2bf7c04393ce1823",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "timcsy/ai-api#4": {
+    "spec_id": "4860ffe59f827756",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "timcsy/ai-api#103": {
+    "spec_id": "5402735dd65949c2",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "timcsy/ai-api#92": {
+    "spec_id": "98dd6ede61831d68",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "timcsy/ai-api#16": {
+    "spec_id": "cf76174cd4b159ee",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "timcsy/ai-api#59": {
+    "spec_id": "edcaa41132cdacc4",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "timcsy/ai-api#6": {
+    "spec_id": "ef20cd1d9ca16bfa",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "tmck-code/yet-another-statusline#66": {
+    "spec_id": "3d64022c5ebeb227",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "tmck-code/yet-another-statusline#79": {
+    "spec_id": "ab49114616975137",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "tmck-code/yet-another-statusline#67": {
+    "spec_id": "be816a8c2a8fae83",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "unoplatform/uno#23288": {
+    "spec_id": "1fbbf5546ded270e",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "updevru/finam-terminal#1": {
+    "spec_id": "53a4909356aab67c",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "updevru/finam-terminal#10": {
+    "spec_id": "89186befe9352a17",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "valence-works/cshells#93": {
+    "spec_id": "a91cf19cbe35425d",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "valence-works/cshells#91": {
+    "spec_id": "d9b034f9c8a8c119",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "valence-works/nuplane#3": {
+    "spec_id": "1947ae758a35c3fe",
+    "role": "primary",
+    "classification": "strict"
+  },
+  "victorGPT/vibeusage#126": {
+    "spec_id": "295c88afea129277",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "victorGPT/vibeusage#115": {
+    "spec_id": "412796f1b5755663",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "victorGPT/vibeusage#137": {
+    "spec_id": "7036e07c3a773b2c",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "wildcard/caro#879": {
+    "spec_id": "f6f662235ed70cef",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "yazelin/ching-tech-os#3": {
+    "spec_id": "06e82b9ebee19e23",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "yazelin/ching-tech-os#1": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "yazelin/ching-tech-os#4": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "yazelin/ching-tech-os#5": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "yazelin/ching-tech-os#7": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "verified"
+  },
+  "yazelin/ching-tech-os#16": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "yazelin/ching-tech-os#22": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "yazelin/ching-tech-os#127": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "yazelin/ching-tech-os#129": {
+    "spec_id": "4dd27bd9e45a3046",
+    "role": "sibling",
+    "verification_status": "not_verified"
+  },
+  "yazelin/ching-tech-os#131": {
+    "spec_id": "a468724c37abfbf3",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "yazelin/ching-tech-os#8": {
+    "spec_id": "b90bca7e98686aa1",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "yazelin/ching-tech-os#43": {
+    "spec_id": "cd61e3ef828ff17a",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "zhuanggenhua/BoardGame#80": {
+    "spec_id": "5695a21f4870ad78",
+    "role": "primary",
+    "classification": "relaxed"
+  },
+  "FBakkensen/al-build-tools#4": {
+    "spec_id": "045b14df3029f6b8",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "Fission-AI/OpenSpec#301": {
+    "spec_id": "709d98964a908547",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "Kulitorum/Decenza#1101": {
+    "spec_id": "b6d6eec64fce07c3",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1101"
+    ]
+  },
+  "Kulitorum/Decenza#1372": {
+    "spec_id": "62bcd1c208bbbea4",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1372"
+    ]
+  },
+  "UseJunior/safe-docx#18": {
+    "spec_id": "6c166f99c03b3886",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "carverauto/serviceradar#2489": {
+    "spec_id": "89659df92f430ef4",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git fetch -q --no-tags failed: fatal: remote error: upload-pack: not our ref 004d09ce37f48bad646a6733a1a2135487f51142\n"
+    ]
+  },
+  "carverauto/serviceradar#2866": {
+    "spec_id": "8d4cca2af944ef28",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git fetch -q --no-tags failed: fatal: remote error: upload-pack: not our ref 695f6caec0cc0a4e5a598681a0ceb8c06d9ba8db\n"
+    ]
+  },
+  "flutter/cocoon#4983": {
+    "spec_id": "aec179b426097b8d",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "gmeligio/flutter-docker-image#503": {
+    "spec_id": "c9bfe7a94b64cc7f",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type",
+      "has_non_test_label"
+    ]
+  },
+  "raphaeltm/simple-agent-manager#1468": {
+    "spec_id": "b62869bae701543f",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "skzv/ccmux#118": {
+    "spec_id": "1cba7eab37d98d3c",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "strelov1/freehire#350": {
+    "spec_id": "eff5b059d7f4824d",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4116": {
+    "spec_id": "21cb19ea968c1733",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4204": {
+    "spec_id": "8251a02cc56a01d3",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "independent_link"
+    ]
+  },
+  "BlackBeltTechnology/pi-agent-dashboard#189": {
+    "spec_id": "14d36dd11ed9bdc6",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "Codagent-AI/agent-validator#83": {
+    "spec_id": "1b73a608bfcd0c23",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "strict_verification_failed",
+      "null_spec_text"
+    ]
+  },
+  "Fission-AI/OpenSpec#48": {
+    "spec_id": "32aac44bdf7024b0",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "HiroyukiFuruno/KatanA#160": {
+    "spec_id": "076ea4a4bf8a87dd",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "Kulitorum/Decenza#1067": {
+    "spec_id": "59a1b4440371192f",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1067"
+    ]
+  },
+  "Kulitorum/Decenza#1236": {
+    "spec_id": "359e146f43919557",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1236"
+    ]
+  },
+  "Kulitorum/Decenza#1369": {
+    "spec_id": "681d73097c931b8c",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1369"
+    ]
+  },
+  "Kulitorum/Decenza#1380": {
+    "spec_id": "f9d2b88161a7896d",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1380"
+    ]
+  },
+  "Kulitorum/Decenza#1381": {
+    "spec_id": "40deb689f1d17902",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1381"
+    ]
+  },
+  "Kulitorum/Decenza#1422": {
+    "spec_id": "afe168c5c8e17d23",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1422"
+    ]
+  },
+  "Kulitorum/Decenza#1446": {
+    "spec_id": "518901bafe85496b",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1446"
+    ]
+  },
+  "Kulitorum/Decenza#1452": {
+    "spec_id": "3216e57f21fb9e13",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for Kulitorum/Decenza#1452"
+    ]
+  },
+  "LIDR-academy/AI4Devs-LTI-extended#13": {
+    "spec_id": "5930087b13075ff7",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for LIDR-academy/AI4Devs-LTI-extended#13"
+    ]
+  },
+  "LIDR-academy/AI4Devs-LTI-extended#14": {
+    "spec_id": "0e2798c3a3289b02",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: GitHub API HTTP 404 for LIDR-academy/AI4Devs-LTI-extended#14"
+    ]
+  },
+  "Myriad-Dreamin/cosmo#114": {
+    "spec_id": "d12d1f9aa67b11e3",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "Myriad-Dreamin/tinymist#2477": {
+    "spec_id": "df3b1836c29cfdf3",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type",
+      "has_existing_file_label",
+      "has_non_test_label"
+    ]
+  },
+  "Soju06/codex-lb#1050": {
+    "spec_id": "9090c39d7d7158d3",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "Soju06/codex-lb#1119": {
+    "spec_id": "705486f665b3d0a9",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "UseJunior/safe-docx#506": {
+    "spec_id": "1235221338576bef",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "Yourdaylight/stock_datasource#64": {
+    "spec_id": "7d538ac20292a14f",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "alotau/dwsolver#17": {
+    "spec_id": "9084aa8f525b30f5",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "archmaxai/archmax#67": {
+    "spec_id": "89f75e4dd94724d2",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "automateyournetwork/netclaw#84": {
+    "spec_id": "d41216ab525b311a",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git fetch -q --no-tags failed: fatal: unable to access 'https://github.com/automateyournetwork/netclaw.git/': Failed to connect to github.com port 443 after 946159 ms: Timeout was reached\n"
+    ]
+  },
+  "cardano-foundation/cardano-wallet#5284": {
+    "spec_id": "f2f88d52fb2ab206",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "carverauto/serviceradar#2268": {
+    "spec_id": "219c2a9508408919",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git fetch -q --no-tags failed: fatal: remote error: upload-pack: not our ref 5c7c94880fdcf8a535373f897e5a5d69ed5e1243\n"
+    ]
+  },
+  "davidmatousek/tachi#293": {
+    "spec_id": "f15c0739884f5bb9",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "davidmatousek/tachi#324": {
+    "spec_id": "009e24b7124bfb95",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "dynatrace-oss/dtwiz#24": {
+    "spec_id": "ba2ae2bb113d0582",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "elastic/esdiag#286": {
+    "spec_id": "b05a5395157a73c1",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "elastic/terraform-provider-elasticstack#2622": {
+    "spec_id": "1039464c2e9b59a1",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "strict_verification_failed",
+      "null_spec_text"
+    ]
+  },
+  "elastic/terraform-provider-elasticstack#2855": {
+    "spec_id": "228102c35ae68b50",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git log --follow --format=%H failed: error: RPC failed; curl 56 Recv failure: Connection reset by peer\nerror: 32752 bytes of body are still expected\nfetch-pack: unexpected disconnect while reading sid"
+    ]
+  },
+  "elastic/terraform-provider-elasticstack#3216": {
+    "spec_id": "885012247771e42e",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "kalbasit/ncps#1109": {
+    "spec_id": "24fc2b0ff9c229f6",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "kalbasit/ncps#1288": {
+    "spec_id": "118f899c2f6d9e8c",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "kniwase/WebComPy#142": {
+    "spec_id": "92f035d3e0a85019",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "strict_verification_failed",
+      "null_spec_text"
+    ]
+  },
+  "mckinsey/agents-at-scale-marketplace#249": {
+    "spec_id": "c04847daf33133fb",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "modu-ai/moai-adk#1043": {
+    "spec_id": "325b6be4939c100d",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  },
+  "modu-ai/moai-adk#633": {
+    "spec_id": "0d011b4cdfa6cf8b",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "pre_change_commit_not_before_implementation"
+    ]
+  },
+  "netclaw-dev/netclaw#483": {
+    "spec_id": "aae96b4e978eac4e",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: git show 66f6dc5fc13e641f9f9b3f1afc3bb312d8694009:openspec/specs/skill-trust-tiers/spec.md failed: fatal: path 'openspec/specs/skill-trust-tiers/spec.md' does not exist in '66f6dc5fc13e641f9f9b3f1afc3"
+    ]
+  },
+  "opencue/gitguardex#667": {
+    "spec_id": "f38c615dc34fc618",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "error: 'T'"
+    ]
+  },
+  "smart-mcp-proxy/mcpproxy-go#162": {
+    "spec_id": "09eea7f39a1cb8cd",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "feature_pr_type"
+    ]
+  },
+  "tencentcloudstack/terraform-provider-tencentcloud#4094": {
+    "spec_id": "5bcc17576239af37",
+    "role": "rejected_primary",
+    "failed_checks": [
+      "has_non_test_label"
+    ]
+  }
+}

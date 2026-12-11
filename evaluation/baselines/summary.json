@@ -1,0 +1,87 @@
+{
+  "dataset": "specmine_spec strict (150 examples, path-only retrieval)",
+  "split_strategy": "repository-disjoint greedy 50/25/25",
+  "split_counts": {
+    "train": 75,
+    "val": 38,
+    "test": 37
+  },
+  "leakage_errors": 0,
+  "BM25": {
+    "val": {
+      "n": 38,
+      "MRR": 0.4305,
+      "Recall@1": 0.3158,
+      "Recall@5": 0.5789,
+      "Recall@10": 0.6316
+    },
+    "test": {
+      "n": 37,
+      "MRR": 0.3682,
+      "Recall@1": 0.1892,
+      "Recall@5": 0.5405,
+      "Recall@10": 0.7027
+    }
+  },
+  "BGE_small_en_v1_5": {
+    "val": {
+      "n": 38,
+      "MRR": 0.4459,
+      "Recall@1": 0.2895,
+      "Recall@5": 0.6053,
+      "Recall@10": 0.6579
+    },
+    "test": {
+      "n": 37,
+      "MRR": 0.516,
+      "Recall@1": 0.3784,
+      "Recall@5": 0.6486,
+      "Recall@10": 0.8108
+    }
+  },
+  "Jina_v2_base_en": {
+    "val": {
+      "n": 38,
+      "MRR": 0.383,
+      "Recall@1": 0.2895,
+      "Recall@5": 0.5526,
+      "Recall@10": 0.6316
+    },
+    "test": {
+      "n": 37,
+      "MRR": 0.456,
+      "Recall@1": 0.3243,
+      "Recall@5": 0.5946,
+      "Recall@10": 0.7838
+    }
+  },
+  "file_mapping": {
+    "results_bm25.json": "BM25 (Okapi BM25, rank-bm25 library)",
+    "results_bge_small.json": "Dense: BAAI/bge-small-en-v1.5 (33M params)",
+    "results_jina_v2_base.json": "Dense: jinaai/jina-embeddings-v2-base-en (137M params, 8192 ctx)",
+    "token_length_report.json": "Jina tokenizer stats on spec texts and path_texts",
+    "results_jina.json": "DEPRECATED/MISNAMED \u2014 contains BGE-small results; superseded by results_bge_small.json"
+  },
+  "token_lengths": {
+    "jina_max_tokens": 8192,
+    "spec_texts": {
+      "n": 150,
+      "mean": 2166.4,
+      "median": 1289.5,
+      "p95": 5312,
+      "max": 14401,
+      "pct_over_512": 82.7,
+      "pct_over_jina_max": 3.3,
+      "n_truncated_by_jina": 5
+    },
+    "candidate_path_texts": {
+      "n": 123117,
+      "mean": 12.8,
+      "median": 12,
+      "max": 38,
+      "pct_over_512": 0.0,
+      "pct_over_jina_max": 0.0
+    },
+    "note": "path_text is the pre-tokenised path string from the pipeline (e.g. 'src components auth login handler ts'). These are always very short; truncation is not a concern for documents."
+  }
+}

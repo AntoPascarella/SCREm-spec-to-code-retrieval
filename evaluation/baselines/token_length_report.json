@@ -1,0 +1,22 @@
+{
+  "jina_max_tokens": 8192,
+  "spec_texts": {
+    "n": 150,
+    "mean": 2166.4,
+    "median": 1289.5,
+    "p95": 5312,
+    "max": 14401,
+    "pct_over_512": 82.7,
+    "pct_over_jina_max": 3.3,
+    "n_truncated_by_jina": 5
+  },
+  "candidate_path_texts": {
+    "n": 123117,
+    "mean": 12.8,
+    "median": 12,
+    "max": 38,
+    "pct_over_512": 0.0,
+    "pct_over_jina_max": 0.0
+  },
+  "note": "path_text is the pre-tokenised path string from the pipeline (e.g. 'src components auth login handler ts'). These are always very short; truncation is not a concern for documents."
+}

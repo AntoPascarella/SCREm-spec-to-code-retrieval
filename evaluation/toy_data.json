@@ -1,0 +1,90 @@
+[
+  {
+    "spec_id": "spec_001_login",
+    "spec_text": "Implement user login with email and password authentication.",
+    "candidate_files": [
+      "auth/login_handler.py",
+      "auth/session.py",
+      "auth/password_utils.py",
+      "user/profile.py",
+      "payment/checkout.py",
+      "notifications/email_sender.py",
+      "auth/oauth.py",
+      "db/models.py",
+      "utils/logger.py",
+      "tests/test_login.py"
+    ],
+    "correct_files": ["auth/login_handler.py"]
+  },
+  {
+    "spec_id": "spec_002_password_reset",
+    "spec_text": "Allow users to reset their password using a link sent by email.",
+    "candidate_files": [
+      "notifications/email_sender.py",
+      "auth/session.py",
+      "auth/password_reset.py",
+      "user/profile.py",
+      "db/models.py",
+      "auth/login_handler.py",
+      "utils/token_generator.py",
+      "tests/test_reset.py",
+      "payment/checkout.py",
+      "auth/oauth.py"
+    ],
+    "correct_files": ["auth/password_reset.py"]
+  },
+  {
+    "spec_id": "spec_003_payment",
+    "spec_text": "Process a credit card payment and update the order status.",
+    "candidate_files": [
+      "payment/checkout.py",
+      "payment/gateway.py",
+      "db/models.py",
+      "user/profile.py",
+      "payment/order_status.py",
+      "auth/login_handler.py",
+      "notifications/email_sender.py",
+      "utils/logger.py",
+      "tests/test_payment.py",
+      "auth/session.py"
+    ],
+    "correct_files": ["payment/gateway.py", "payment/order_status.py"]
+  },
+  {
+    "spec_id": "spec_004_profile_update",
+    "spec_text": "Let a user update their profile information such as name and address.",
+    "candidate_files": [
+      "auth/login_handler.py",
+      "payment/checkout.py",
+      "notifications/email_sender.py",
+      "auth/session.py",
+      "db/models.py",
+      "utils/logger.py",
+      "auth/oauth.py",
+      "payment/gateway.py",
+      "tests/test_login.py",
+      "auth/password_reset.py",
+      "tests/test_profile.py",
+      "user/profile_update.py",
+      "payment/order_status.py"
+    ],
+    "correct_files": ["user/profile_update.py"]
+  },
+  {
+    "spec_id": "spec_005_email_notification",
+    "spec_text": "Send an email notification to the customer when their order ships.",
+    "candidate_files": [
+      "auth/login_handler.py",
+      "payment/checkout.py",
+      "db/models.py",
+      "user/profile.py",
+      "auth/session.py",
+      "payment/gateway.py",
+      "utils/logger.py",
+      "auth/oauth.py",
+      "tests/test_login.py",
+      "payment/order_status.py"
+    ],
+    "correct_files": ["notifications/shipping_email.py"]
+  }
+]

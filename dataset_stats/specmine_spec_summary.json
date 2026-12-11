@@ -1,0 +1,158 @@
+{
+  "label": "specmine_spec path-only spec-level dataset",
+  "source_prs": 500,
+  "unique_specs": 435,
+  "unique_repos": 115,
+  "counts": {
+    "strict": 150,
+    "relaxed": 285,
+    "rejected": 58
+  },
+  "multi_pr": {
+    "specs_with_2plus_prs": 25,
+    "specs_with_1_pr": 410,
+    "max_prs_per_spec": 8,
+    "total_sibling_prs_used": 58,
+    "extra_labels_from_siblings": 324
+  },
+  "candidates_per_example": {
+    "strict": {
+      "n": 150,
+      "min": 23,
+      "median": 340.5,
+      "p90": 1972,
+      "max": 3551
+    },
+    "relaxed": {
+      "n": 285,
+      "min": 3,
+      "median": 337,
+      "p90": 1980,
+      "max": 10132
+    }
+  },
+  "labels_per_example": {
+    "strict": {
+      "n": 150,
+      "min": 1,
+      "median": 6.0,
+      "p90": 18,
+      "max": 29
+    },
+    "relaxed": {
+      "n": 285,
+      "min": 1,
+      "median": 6,
+      "p90": 20,
+      "max": 168
+    }
+  },
+  "spec_text_versions": {
+    "specs_with_1_version": 410,
+    "specs_with_2plus_versions": 25
+  },
+  "splits": {
+    "train": {
+      "strict": 117,
+      "relaxed": 210,
+      "repos": 87
+    },
+    "val": {
+      "strict": 28,
+      "relaxed": 45,
+      "repos": 17
+    },
+    "test": {
+      "strict": 5,
+      "relaxed": 30,
+      "repos": 11
+    }
+  },
+  "integrity": {
+    "errors": [],
+    "error_count": 0,
+    "checked": 435
+  },
+  "top_repos_by_spec_count": [
+    [
+      "kniwase/WebComPy",
+      24
+    ],
+    [
+      "BlackBeltTechnology/pi-agent-dashboard",
+      23
+    ],
+    [
+      "elastic/terraform-provider-elasticstack",
+      21
+    ],
+    [
+      "epam/ai-dial-admin-frontend",
+      17
+    ],
+    [
+      "alfredoperez/speckit-companion",
+      15
+    ],
+    [
+      "hugr-lab/mssql-extension",
+      14
+    ],
+    [
+      "tencentcloudstack/terraform-provider-tencentcloud",
+      14
+    ],
+    [
+      "theoden8/webspace_app",
+      14
+    ],
+    [
+      "Soju06/codex-lb",
+      13
+    ],
+    [
+      "qixing-jk/all-api-hub",
+      13
+    ],
+    [
+      "smart-mcp-proxy/mcpproxy-go",
+      11
+    ],
+    [
+      "alkem-io/client-web",
+      10
+    ],
+    [
+      "codeready-toolchain/claw-operator",
+      9
+    ],
+    [
+      "timcsy/ai-api",
+      9
+    ],
+    [
+      "Myriad-Dreamin/cosmo",
+      8
+    ],
+    [
+      "davidmatousek/tachi",
+      8
+    ],
+    [
+      "kalbasit/ncps",
+      8
+    ],
+    [
+      "gitstore-dev/GitStore",
+      7
+    ],
+    [
+      "modu-ai/moai-adk",
+      6
+    ],
+    [
+      "Badminton-Apps/badman",
+      5
+    ]
+  ]
+}

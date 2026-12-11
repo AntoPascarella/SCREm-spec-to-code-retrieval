@@ -1,0 +1,1221 @@
+{
+  "metrics": {
+    "val": {
+      "n": 38,
+      "MRR": 0.4305,
+      "Recall@1": 0.3158,
+      "Recall@5": 0.5789,
+      "Recall@10": 0.6316
+    },
+    "test": {
+      "n": 37,
+      "MRR": 0.3682,
+      "Recall@1": 0.1892,
+      "Recall@5": 0.5405,
+      "Recall@10": 0.7027
+    }
+  },
+  "per_example": [
+    {
+      "repo_name": "Badminton-Apps/badman",
+      "split": "val",
+      "n_candidates": 1686,
+      "n_correct": 3,
+      "rank_of_first_correct": 81,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1677,
+      "n_correct": 3,
+      "rank_of_first_correct": 283,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1546,
+      "n_correct": 10,
+      "rank_of_first_correct": 5,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1921,
+      "n_correct": 11,
+      "rank_of_first_correct": 5,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1668,
+      "n_correct": 6,
+      "rank_of_first_correct": 68,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 2196,
+      "n_correct": 6,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 2139,
+      "n_correct": 6,
+      "rank_of_first_correct": 39,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1852,
+      "n_correct": 4,
+      "rank_of_first_correct": 22,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1998,
+      "n_correct": 1,
+      "rank_of_first_correct": 1998,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1862,
+      "n_correct": 10,
+      "rank_of_first_correct": 13,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1928,
+      "n_correct": 4,
+      "rank_of_first_correct": 86,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1547,
+      "n_correct": 15,
+      "rank_of_first_correct": 22,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1645,
+      "n_correct": 7,
+      "rank_of_first_correct": 57,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1972,
+      "n_correct": 16,
+      "rank_of_first_correct": 17,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1880,
+      "n_correct": 10,
+      "rank_of_first_correct": 4,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1681,
+      "n_correct": 17,
+      "rank_of_first_correct": 99,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1659,
+      "n_correct": 13,
+      "rank_of_first_correct": 28,
+      "spec_timing": "updated_in_pr_before_code"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1855,
+      "n_correct": 2,
+      "rank_of_first_correct": 1069,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1958,
+      "n_correct": 15,
+      "rank_of_first_correct": 4,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 1431,
+      "n_correct": 6,
+      "rank_of_first_correct": 7,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "split": "train",
+      "n_candidates": 2078,
+      "n_correct": 5,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Codagent-AI/agent-validator",
+      "split": "test",
+      "n_candidates": 59,
+      "n_correct": 15,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "split": "train",
+      "n_candidates": 137,
+      "n_correct": 4,
+      "rank_of_first_correct": 10,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "split": "train",
+      "n_candidates": 136,
+      "n_correct": 1,
+      "rank_of_first_correct": 25,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "split": "train",
+      "n_candidates": 115,
+      "n_correct": 1,
+      "rank_of_first_correct": 61,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "split": "train",
+      "n_candidates": 220,
+      "n_correct": 10,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "split": "train",
+      "n_candidates": 135,
+      "n_correct": 1,
+      "rank_of_first_correct": 101,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "HamedMP/matrix-os",
+      "split": "test",
+      "n_candidates": 1271,
+      "n_correct": 29,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "HamedMP/matrix-os",
+      "split": "test",
+      "n_candidates": 2148,
+      "n_correct": 12,
+      "rank_of_first_correct": 6,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "HamedMP/matrix-os",
+      "split": "test",
+      "n_candidates": 737,
+      "n_correct": 24,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 117,
+      "n_correct": 10,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 104,
+      "n_correct": 2,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 93,
+      "n_correct": 5,
+      "rank_of_first_correct": 37,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 119,
+      "n_correct": 5,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 105,
+      "n_correct": 5,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "split": "test",
+      "n_candidates": 104,
+      "n_correct": 3,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/tinymist",
+      "split": "train",
+      "n_candidates": 563,
+      "n_correct": 2,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/tinymist",
+      "split": "train",
+      "n_candidates": 570,
+      "n_correct": 3,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Myriad-Dreamin/tinymist",
+      "split": "train",
+      "n_candidates": 563,
+      "n_correct": 2,
+      "rank_of_first_correct": 9,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "S2thend/cursor-history",
+      "split": "train",
+      "n_candidates": 58,
+      "n_correct": 13,
+      "rank_of_first_correct": 3,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "S2thend/cursor-history",
+      "split": "train",
+      "n_candidates": 58,
+      "n_correct": 16,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Shen-Ming-Hong/singular-blockly",
+      "split": "val",
+      "n_candidates": 211,
+      "n_correct": 22,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Shen-Ming-Hong/singular-blockly",
+      "split": "val",
+      "n_candidates": 210,
+      "n_correct": 20,
+      "rank_of_first_correct": 20,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "Shen-Ming-Hong/singular-blockly",
+      "split": "val",
+      "n_candidates": 261,
+      "n_correct": 28,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "Splode/pomotroid",
+      "split": "val",
+      "n_candidates": 54,
+      "n_correct": 10,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "adibendahan/SimplyFilterSMS-iOS",
+      "split": "val",
+      "n_candidates": 78,
+      "n_correct": 11,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "adibendahan/SimplyFilterSMS-iOS",
+      "split": "val",
+      "n_candidates": 85,
+      "n_correct": 25,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 1662,
+      "n_correct": 21,
+      "rank_of_first_correct": 7,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 2595,
+      "n_correct": 26,
+      "rank_of_first_correct": 27,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 1953,
+      "n_correct": 4,
+      "rank_of_first_correct": 96,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 2789,
+      "n_correct": 2,
+      "rank_of_first_correct": 10,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 2741,
+      "n_correct": 8,
+      "rank_of_first_correct": 36,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "split": "train",
+      "n_candidates": 1953,
+      "n_correct": 17,
+      "rank_of_first_correct": 3,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/server",
+      "split": "train",
+      "n_candidates": 3115,
+      "n_correct": 19,
+      "rank_of_first_correct": 50,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "alkem-io/server",
+      "split": "train",
+      "n_candidates": 2672,
+      "n_correct": 10,
+      "rank_of_first_correct": 49,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "atilladeniz/Kubeli",
+      "split": "val",
+      "n_candidates": 409,
+      "n_correct": 1,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "atilladeniz/Kubeli",
+      "split": "val",
+      "n_candidates": 468,
+      "n_correct": 17,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "atman-33/openspec-for-copilot",
+      "split": "test",
+      "n_candidates": 57,
+      "n_correct": 5,
+      "rank_of_first_correct": 7,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "bitovi/cascade-mcp",
+      "split": "train",
+      "n_candidates": 197,
+      "n_correct": 14,
+      "rank_of_first_correct": 5,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "complytime/complyctl",
+      "split": "val",
+      "n_candidates": 96,
+      "n_correct": 3,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "daemonicai/dmon-core",
+      "split": "test",
+      "n_candidates": 249,
+      "n_correct": 11,
+      "rank_of_first_correct": 17,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "daemonicai/dmon-core",
+      "split": "test",
+      "n_candidates": 300,
+      "n_correct": 7,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "daemonicai/dmon-core",
+      "split": "test",
+      "n_candidates": 571,
+      "n_correct": 5,
+      "rank_of_first_correct": 120,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "davidmatousek/tachi",
+      "split": "train",
+      "n_candidates": 133,
+      "n_correct": 3,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "davidmatousek/tachi",
+      "split": "train",
+      "n_candidates": 155,
+      "n_correct": 1,
+      "rank_of_first_correct": 45,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "davidmatousek/tachi",
+      "split": "train",
+      "n_candidates": 105,
+      "n_correct": 3,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "davidmatousek/tachi",
+      "split": "train",
+      "n_candidates": 171,
+      "n_correct": 2,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "elastic/esdiag",
+      "split": "test",
+      "n_candidates": 173,
+      "n_correct": 11,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1662,
+      "n_correct": 20,
+      "rank_of_first_correct": 19,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1106,
+      "n_correct": 2,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1743,
+      "n_correct": 2,
+      "rank_of_first_correct": 411,
+      "spec_timing": "updated_in_pr_before_code"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1513,
+      "n_correct": 3,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 974,
+      "n_correct": 6,
+      "rank_of_first_correct": 67,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1741,
+      "n_correct": 10,
+      "rank_of_first_correct": 100,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 2022,
+      "n_correct": 6,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1511,
+      "n_correct": 5,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1055,
+      "n_correct": 6,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1000,
+      "n_correct": 25,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1879,
+      "n_correct": 2,
+      "rank_of_first_correct": 13,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1575,
+      "n_correct": 3,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 2156,
+      "n_correct": 14,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "split": "val",
+      "n_candidates": 1031,
+      "n_correct": 6,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "elsa-workflows/elsa-core",
+      "split": "train",
+      "n_candidates": 3064,
+      "n_correct": 5,
+      "rank_of_first_correct": 9,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "elsa-workflows/elsa-studio",
+      "split": "val",
+      "n_candidates": 680,
+      "n_correct": 6,
+      "rank_of_first_correct": 52,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "flutter/cocoon",
+      "split": "test",
+      "n_candidates": 633,
+      "n_correct": 18,
+      "rank_of_first_correct": 42,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "hugr-lab/mssql-extension",
+      "split": "test",
+      "n_candidates": 172,
+      "n_correct": 11,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "hugr-lab/mssql-extension",
+      "split": "test",
+      "n_candidates": 192,
+      "n_correct": 7,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "jcfischer/supertag-cli",
+      "split": "train",
+      "n_candidates": 297,
+      "n_correct": 6,
+      "rank_of_first_correct": 45,
+      "spec_timing": "updated_in_pr_before_code"
+    },
+    {
+      "repo_name": "jcfischer/supertag-cli",
+      "split": "train",
+      "n_candidates": 305,
+      "n_correct": 5,
+      "rank_of_first_correct": 68,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kalbasit/ncps",
+      "split": "val",
+      "n_candidates": 328,
+      "n_correct": 6,
+      "rank_of_first_correct": 39,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kalbasit/ncps",
+      "split": "val",
+      "n_candidates": 264,
+      "n_correct": 3,
+      "rank_of_first_correct": 140,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 196,
+      "n_correct": 15,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 217,
+      "n_correct": 2,
+      "rank_of_first_correct": 85,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 256,
+      "n_correct": 18,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 237,
+      "n_correct": 2,
+      "rank_of_first_correct": 115,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 264,
+      "n_correct": 5,
+      "rank_of_first_correct": 119,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 355,
+      "n_correct": 14,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 256,
+      "n_correct": 7,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 256,
+      "n_correct": 3,
+      "rank_of_first_correct": 15,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 360,
+      "n_correct": 14,
+      "rank_of_first_correct": 14,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 193,
+      "n_correct": 5,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 225,
+      "n_correct": 12,
+      "rank_of_first_correct": 5,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 228,
+      "n_correct": 13,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 194,
+      "n_correct": 8,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 266,
+      "n_correct": 12,
+      "rank_of_first_correct": 3,
+      "spec_timing": "updated_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 236,
+      "n_correct": 2,
+      "rank_of_first_correct": 138,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 237,
+      "n_correct": 3,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 340,
+      "n_correct": 5,
+      "rank_of_first_correct": 47,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 226,
+      "n_correct": 22,
+      "rank_of_first_correct": 6,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 364,
+      "n_correct": 2,
+      "rank_of_first_correct": 2,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "split": "train",
+      "n_candidates": 212,
+      "n_correct": 10,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "kusari-oss/darnit",
+      "split": "train",
+      "n_candidates": 297,
+      "n_correct": 12,
+      "rank_of_first_correct": 3,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "mckinsey/agents-at-scale-ark",
+      "split": "val",
+      "n_candidates": 1140,
+      "n_correct": 4,
+      "rank_of_first_correct": 13,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "mckinsey/agents-at-scale-marketplace",
+      "split": "test",
+      "n_candidates": 61,
+      "n_correct": 1,
+      "rank_of_first_correct": 22,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "memorysaver/looplia-core",
+      "split": "test",
+      "n_candidates": 151,
+      "n_correct": 6,
+      "rank_of_first_correct": 3,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "memorysaver/looplia-core",
+      "split": "test",
+      "n_candidates": 151,
+      "n_correct": 3,
+      "rank_of_first_correct": 5,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "modu-ai/moai-adk",
+      "split": "val",
+      "n_candidates": 1332,
+      "n_correct": 2,
+      "rank_of_first_correct": 9,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "modu-ai/moai-adk",
+      "split": "val",
+      "n_candidates": 885,
+      "n_correct": 4,
+      "rank_of_first_correct": 97,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "modu-ai/moai-adk",
+      "split": "val",
+      "n_candidates": 898,
+      "n_correct": 25,
+      "rank_of_first_correct": 12,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "modu-ai/moai-adk",
+      "split": "val",
+      "n_candidates": 1317,
+      "n_correct": 3,
+      "rank_of_first_correct": 25,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "mohsenoid/CertHunter",
+      "split": "train",
+      "n_candidates": 49,
+      "n_correct": 12,
+      "rank_of_first_correct": 3,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "nanorepublica/django-deadcode",
+      "split": "val",
+      "n_candidates": 23,
+      "n_correct": 4,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "onlineeric/speedy-git-ext",
+      "split": "test",
+      "n_candidates": 167,
+      "n_correct": 17,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "pmcfadin/cqlite",
+      "split": "train",
+      "n_candidates": 1271,
+      "n_correct": 15,
+      "rank_of_first_correct": 15,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "pmndrs/react-spring",
+      "split": "val",
+      "n_candidates": 258,
+      "n_correct": 18,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 985,
+      "n_correct": 5,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 1004,
+      "n_correct": 18,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 1323,
+      "n_correct": 8,
+      "rank_of_first_correct": 20,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 581,
+      "n_correct": 11,
+      "rank_of_first_correct": 45,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 932,
+      "n_correct": 5,
+      "rank_of_first_correct": 18,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "qixing-jk/all-api-hub",
+      "split": "test",
+      "n_candidates": 988,
+      "n_correct": 4,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "reason-healthcare/rh",
+      "split": "test",
+      "n_candidates": 1376,
+      "n_correct": 7,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "roblibob/minute",
+      "split": "train",
+      "n_candidates": 217,
+      "n_correct": 2,
+      "rank_of_first_correct": 8,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "safe-global/safe-wallet-monorepo",
+      "split": "val",
+      "n_candidates": 3551,
+      "n_correct": 7,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "shep-ai/shep",
+      "split": "train",
+      "n_candidates": 341,
+      "n_correct": 12,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "shep-ai/shep",
+      "split": "train",
+      "n_candidates": 142,
+      "n_correct": 5,
+      "rank_of_first_correct": 15,
+      "spec_timing": "updated_in_pr_before_code"
+    },
+    {
+      "repo_name": "smart-mcp-proxy/mcpproxy-go",
+      "split": "test",
+      "n_candidates": 350,
+      "n_correct": 17,
+      "rank_of_first_correct": 6,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "strelov1/freehire",
+      "split": "val",
+      "n_candidates": 779,
+      "n_correct": 11,
+      "rank_of_first_correct": 10,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "strelov1/freehire",
+      "split": "val",
+      "n_candidates": 125,
+      "n_correct": 14,
+      "rank_of_first_correct": 2,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "timcsy/ai-api",
+      "split": "test",
+      "n_candidates": 239,
+      "n_correct": 16,
+      "rank_of_first_correct": 3,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "timcsy/ai-api",
+      "split": "test",
+      "n_candidates": 115,
+      "n_correct": 3,
+      "rank_of_first_correct": 6,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "timcsy/ai-api",
+      "split": "test",
+      "n_candidates": 88,
+      "n_correct": 10,
+      "rank_of_first_correct": 6,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "timcsy/ai-api",
+      "split": "test",
+      "n_candidates": 259,
+      "n_correct": 5,
+      "rank_of_first_correct": 40,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "timcsy/ai-api",
+      "split": "test",
+      "n_candidates": 106,
+      "n_correct": 5,
+      "rank_of_first_correct": 7,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "tmck-code/yet-another-statusline",
+      "split": "test",
+      "n_candidates": 89,
+      "n_correct": 3,
+      "rank_of_first_correct": 11,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "tmck-code/yet-another-statusline",
+      "split": "test",
+      "n_candidates": 89,
+      "n_correct": 5,
+      "rank_of_first_correct": 16,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "updevru/finam-terminal",
+      "split": "train",
+      "n_candidates": 24,
+      "n_correct": 11,
+      "rank_of_first_correct": 1,
+      "spec_timing": "existed_before_pr"
+    },
+    {
+      "repo_name": "updevru/finam-terminal",
+      "split": "train",
+      "n_candidates": 47,
+      "n_correct": 17,
+      "rank_of_first_correct": 1,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "valence-works/cshells",
+      "split": "train",
+      "n_candidates": 253,
+      "n_correct": 20,
+      "rank_of_first_correct": 9,
+      "spec_timing": "added_in_pr_before_code"
+    },
+    {
+      "repo_name": "valence-works/nuplane",
+      "split": "val",
+      "n_candidates": 39,
+      "n_correct": 15,
+      "rank_of_first_correct": 4,
+      "spec_timing": "added_in_pr_before_code"
+    }
+  ],
+  "runtime_seconds": 6.7
+}

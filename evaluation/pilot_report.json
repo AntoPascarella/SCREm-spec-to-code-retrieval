@@ -1,0 +1,378 @@
+{
+  "seed": 20261011,
+  "metadata_funnel": [
+    {
+      "step": "0. spec touched by a PR",
+      "pairs": 24811,
+      "prs": 5316,
+      "repos": 229
+    },
+    {
+      "step": "1. PR merged",
+      "pairs": 24811,
+      "prs": 5316,
+      "repos": 229
+    },
+    {
+      "step": "2. independent link (spec_links #PR or name tokens)",
+      "pairs": 13373,
+      "prs": 4435,
+      "repos": 216
+    },
+    {
+      "step": "3. not a release/sync PR",
+      "pairs": 11458,
+      "prs": 4132,
+      "repos": 209
+    },
+    {
+      "step": "4. PR targets the default branch",
+      "pairs": 10680,
+      "prs": 3854,
+      "repos": 202
+    },
+    {
+      "step": "5. >=1 modified/deleted eligible code file",
+      "pairs": 7857,
+      "prs": 2957,
+      "repos": 191
+    },
+    {
+      "step": "6. <= 30 labels",
+      "pairs": 6034,
+      "prs": 2707,
+      "repos": 187
+    },
+    {
+      "step": "7. no earlier merged PR on the same per-change spec",
+      "pairs": 5683,
+      "prs": 2575,
+      "repos": 183
+    },
+    {
+      "step": "8. one primary spec per PR",
+      "pairs": 2575,
+      "prs": 2575,
+      "repos": 183
+    }
+  ],
+  "classification_by_stratum": {
+    "added_in_pr": {
+      "population": 2090,
+      "sampled": 20,
+      "strict": 4,
+      "relaxed": 14,
+      "rejected": 2,
+      "strict_rate_ci95": [
+        0.081,
+        0.416
+      ],
+      "relaxed_rate_ci95": [
+        0.481,
+        0.855
+      ],
+      "est_strict": 418,
+      "est_strict_range": [
+        169,
+        869
+      ],
+      "est_relaxed": 1463,
+      "est_relaxed_range": [
+        1005,
+        1787
+      ]
+    },
+    "pre_existing_change_spec": {
+      "population": 366,
+      "sampled": 20,
+      "strict": 12,
+      "relaxed": 0,
+      "rejected": 8,
+      "strict_rate_ci95": [
+        0.387,
+        0.781
+      ],
+      "relaxed_rate_ci95": [
+        0,
+        0.161
+      ],
+      "est_strict": 220,
+      "est_strict_range": [
+        142,
+        286
+      ],
+      "est_relaxed": 0,
+      "est_relaxed_range": [
+        0,
+        59
+      ]
+    },
+    "living_spec": {
+      "population": 119,
+      "sampled": 10,
+      "strict": 0,
+      "relaxed": 7,
+      "rejected": 3,
+      "strict_rate_ci95": [
+        0,
+        0.278
+      ],
+      "relaxed_rate_ci95": [
+        0.397,
+        0.892
+      ],
+      "est_strict": 0,
+      "est_strict_range": [
+        0,
+        33
+      ],
+      "est_relaxed": 83,
+      "est_relaxed_range": [
+        47,
+        106
+      ]
+    }
+  },
+  "population_estimate (metadata-eligible PRs x pilot rate; ranges are per-stratum 95% Wilson bounds summed)": {
+    "strict": {
+      "estimate": 638,
+      "range": [
+        311,
+        1188
+      ]
+    },
+    "relaxed": {
+      "estimate": 1546,
+      "range": [
+        1052,
+        1952
+      ]
+    }
+  },
+  "rejection_reasons": [
+    [
+      "independent_link",
+      7
+    ],
+    [
+      "feature_pr_type",
+      2
+    ],
+    [
+      "has_non_test_label",
+      2
+    ],
+    [
+      "error: git fetch -q --no-tags failed: fatal: remote error: upload-pack: not our ref 695f6caec0cc0a4e5a598681a0ceb8c06d9ba8db\n",
+      1
+    ],
+    [
+      "error: git fetch -q --no-tags failed: fatal: remote error: upload-pack: not our ref 004d09ce37f48bad646a6733a1a2135487f51142\n",
+      1
+    ],
+    [
+      "pre_change_commit_not_before_implementation",
+      1
+    ]
+  ],
+  "spec_timing_by_class": {
+    "strict": {
+      "existed_before_pr": 12,
+      "added_in_pr_before_code": 4
+    },
+    "relaxed": {
+      "added_in_same_commit_as_code": 12,
+      "added_after_code": 2,
+      "modified_alongside_code": 7
+    },
+    "rejected": {
+      "null": 2,
+      "existed_before_pr": 6,
+      "added_in_same_commit_as_code": 1,
+      "added_in_pr_before_code": 1,
+      "modified_alongside_code": 3
+    }
+  },
+  "manual_review": {
+    "UseJunior/safe-docx#18": [
+      "rename with changes: packages/docx-mcp/src/tools/download.test.ts -> packages/docx-mcp/src/tools/save.test.ts (80% similar)",
+      "rename with changes: packages/docx-mcp/src/tools/download.ts -> packages/docx-mcp/src/tools/save.ts (91% similar)",
+      "rename with changes: packages/docx-mcp/src/tools/update_safe_docx_download_defaults_and_stable_node_ids.test.ts -> packages/docx-mcp/src/tools/update_safe_docx_save_defaults_and_stable_node_ids.test.ts (91% similar)"
+    ],
+    "hugr-lab/mssql-extension#6": [
+      "rename with changes: src/include/encoding/datetime_encoding.hpp -> src/include/tds/encoding/datetime_encoding.hpp (97% similar)",
+      "rename with changes: src/include/encoding/decimal_encoding.hpp -> src/include/tds/encoding/decimal_encoding.hpp (96% similar)",
+      "rename with changes: src/include/encoding/guid_encoding.hpp -> src/include/tds/encoding/guid_encoding.hpp (96% similar)",
+      "rename with changes: src/include/encoding/type_converter.hpp -> src/include/tds/encoding/type_converter.hpp (98% similar)",
+      "rename with changes: src/include/encoding/utf16.hpp -> src/include/tds/encoding/utf16.hpp (97% similar)",
+      "rename with changes: src/tls/mbedtls_compat.h -> src/include/tds/tls/mbedtls_compat.h (74% similar)",
+      "rename with changes: src/encoding/datetime_encoding.cpp -> src/tds/encoding/datetime_encoding.cpp (97% similar)",
+      "rename with changes: src/encoding/decimal_encoding.cpp -> src/tds/encoding/decimal_encoding.cpp (93% similar)",
+      "rename with changes: src/encoding/guid_encoding.cpp -> src/tds/encoding/guid_encoding.cpp (96% similar)",
+      "rename with changes: src/encoding/type_converter.cpp -> src/tds/encoding/type_converter.cpp (98% similar)",
+      "rename with changes: src/encoding/utf16.cpp -> src/tds/encoding/utf16.cpp (98% similar)",
+      "rename with changes: src/tds/connection_pool.cpp -> src/tds/tds_connection_pool.cpp (99% similar)",
+      "rename with changes: src/tls/tds_tls_context.cpp -> src/tds/tls/tds_tls_context.cpp (98% similar)",
+      "rename with changes: src/tls/tds_tls_impl.cpp -> src/tds/tls/tds_tls_impl.cpp (99% similar)"
+    ],
+    "Flopsstuff/ksef-client-ts#4": [
+      "rename with changes: tests/e2e/25-workflow-external-signing.test.ts -> tests/e2e/24-workflow-external-signing.test.ts (97% similar)",
+      "rename with changes: tests/e2e/23-error-handling.test.ts -> tests/e2e/25-error-handling.test.ts (96% similar)",
+      "rename with changes: tests/e2e/24-duplicate-invoice.test.ts -> tests/e2e/26-duplicate-invoice.test.ts (95% similar)",
+      "rename with changes: tests/e2e/26-upo-parsing.test.ts -> tests/e2e/28-upo-parsing.test.ts (87% similar)"
+    ]
+  },
+  "cost": {
+    "median_seconds": 2.5,
+    "total_seconds": 166,
+    "max_repo_cache_mb": 169.2
+  },
+  "integrity_and_lengths": {
+    "errors": [],
+    "code_store_lossy_blobs": 0,
+    "code_store_blobs": 27574,
+    "split_by_repo": {
+      "train": [
+        "BlackBeltTechnology/pi-agent-dashboard",
+        "Kulitorum/Decenza",
+        "Myriad-Dreamin/cosmo",
+        "S2thend/cursor-history",
+        "alkem-io/client-web",
+        "codeready-toolchain/claw-operator",
+        "davidmatousek/tachi",
+        "elastic/terraform-provider-elasticstack",
+        "epam/ai-dial-admin-frontend",
+        "halo-dev/halo",
+        "hugr-lab/mssql-extension",
+        "kiaquila/unicorn-hub",
+        "kusari-oss/darnit",
+        "mckinsey/agents-at-scale-marketplace",
+        "modu-ai/moai-adk",
+        "netclaw-dev/netclaw",
+        "rustyrazorblade/easy-db-lab",
+        "sett4/chissu-pam",
+        "theoden8/webspace_app",
+        "tmck-code/yet-another-statusline",
+        "updevru/finam-terminal"
+      ],
+      "val": [
+        "atilladeniz/Kubeli",
+        "daemonicai/dmon-core",
+        "gitstore-dev/GitStore",
+        "kniwase/WebComPy",
+        "yazelin/ching-tech-os"
+      ],
+      "test": [
+        "Flopsstuff/ksef-client-ts",
+        "MrPowers/chispa",
+        "victorGPT/vibeusage"
+      ]
+    },
+    "report": {
+      "strict": {
+        "examples": 16,
+        "repos": 12,
+        "splits": {
+          "train": 12,
+          "val": 4,
+          "test": 0
+        },
+        "spec_tokens": {
+          "n": 16,
+          "median": 958.0,
+          "p95": 4679,
+          "max": 4679,
+          "pct_over_8192": 0.0
+        },
+        "path_text_tokens": {
+          "n": 10485,
+          "median": 12,
+          "p95": 17,
+          "max": 38,
+          "pct_over_8192": 0.0
+        },
+        "candidates_per_example": {
+          "n": 16,
+          "median": 318.5,
+          "p95": 2022,
+          "max": 2022,
+          "pct_over_1000": 25.0
+        },
+        "labels_per_example": {
+          "n": 16,
+          "median": 5.0,
+          "p95": 12,
+          "max": 12,
+          "pct_over_10": 18.8
+        },
+        "label_test_file_pct": 27.6,
+        "path_only_diagnostics": {
+          "label_filename_not_unique_pct": 27.6,
+          "label_full_path_in_spec_pct": 2.3,
+          "label_filename_in_spec_pct": 2.3,
+          "random_recall_at_10": 0.071,
+          "random_mrr": 0.116
+        },
+        "code_tokens_unique_files": {
+          "n": 8375,
+          "median": 1279,
+          "p95": 7441,
+          "max": 89498,
+          "pct_over_8192": 4.0
+        }
+      },
+      "relaxed": {
+        "examples": 21,
+        "repos": 18,
+        "splits": {
+          "train": 16,
+          "val": 2,
+          "test": 3
+        },
+        "spec_tokens": {
+          "n": 21,
+          "median": 2281,
+          "p95": 10221,
+          "max": 10755,
+          "pct_over_8192": 9.5
+        },
+        "path_text_tokens": {
+          "n": 10889,
+          "median": 16,
+          "p95": 23,
+          "max": 33,
+          "pct_over_8192": 0.0
+        },
+        "candidates_per_example": {
+          "n": 21,
+          "median": 168,
+          "p95": 1763,
+          "max": 2106,
+          "pct_over_1000": 23.8
+        },
+        "labels_per_example": {
+          "n": 21,
+          "median": 6,
+          "p95": 24,
+          "max": 30,
+          "pct_over_10": 33.3
+        },
+        "label_test_file_pct": 24.5,
+        "path_only_diagnostics": {
+          "label_filename_not_unique_pct": 13.0,
+          "label_full_path_in_spec_pct": 1.5,
+          "label_filename_in_spec_pct": 3.0,
+          "random_recall_at_10": 0.135,
+          "random_mrr": 0.189
+        },
+        "code_tokens_unique_files": {
+          "n": 9971,
+          "median": 814,
+          "p95": 5191,
+          "max": 102723,
+          "pct_over_8192": 2.2
+        }
+      }
+    }
+  }
+}

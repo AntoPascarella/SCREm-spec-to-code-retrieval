@@ -1,0 +1,683 @@
+{
+  "seed": 20261011,
+  "strata_sizes": {
+    "pre_existing_change_spec": 20,
+    "added_in_pr": 20,
+    "living_spec": 10
+  },
+  "max_per_repo": 2,
+  "population_by_stratum": {
+    "added_in_pr": 2090,
+    "pre_existing_change_spec": 366,
+    "living_spec": 119
+  },
+  "funnel": [
+    {
+      "step": "0. spec touched by a PR",
+      "pairs": 24811,
+      "prs": 5316,
+      "repos": 229
+    },
+    {
+      "step": "1. PR merged",
+      "pairs": 24811,
+      "prs": 5316,
+      "repos": 229
+    },
+    {
+      "step": "2. independent link (spec_links #PR or name tokens)",
+      "pairs": 13373,
+      "prs": 4435,
+      "repos": 216
+    },
+    {
+      "step": "3. not a release/sync PR",
+      "pairs": 11458,
+      "prs": 4132,
+      "repos": 209
+    },
+    {
+      "step": "4. PR targets the default branch",
+      "pairs": 10680,
+      "prs": 3854,
+      "repos": 202
+    },
+    {
+      "step": "5. >=1 modified/deleted eligible code file",
+      "pairs": 7857,
+      "prs": 2957,
+      "repos": 191
+    },
+    {
+      "step": "6. <= 30 labels",
+      "pairs": 6034,
+      "prs": 2707,
+      "repos": 187
+    },
+    {
+      "step": "7. no earlier merged PR on the same per-change spec",
+      "pairs": 5683,
+      "prs": 2575,
+      "repos": 183
+    },
+    {
+      "step": "8. one primary spec per PR",
+      "pairs": 2575,
+      "prs": 2575,
+      "repos": 183
+    }
+  ],
+  "sample": [
+    {
+      "repo_name": "kniwase/WebComPy",
+      "pr_number": 186,
+      "spec_id": "d365ed18987e6158",
+      "spec_path": "openspec/changes/archive/2026-07-03-feat-client-only-component/specs/client-only/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 5,
+      "other_spec_ids": [
+        "e814549d77c55587"
+      ]
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "pr_number": 2299,
+      "spec_id": "2f7fd64cbac4d0df",
+      "spec_path": "openspec/changes/archive/2026-04-15-migrate-kibana-synthetics-private-location-to-kbapi/specs/kibana-synthetics-private-location/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 6,
+      "other_spec_ids": [
+        "475e2a89507fd569"
+      ]
+    },
+    {
+      "repo_name": "elastic/terraform-provider-elasticstack",
+      "pr_number": 3914,
+      "spec_id": "69b2908b8ac0cc03",
+      "spec_path": "openspec/changes/archive/2026-06-26-fix-state-upgrader-nullify-empty-string/specs/elasticsearch-index-component-template/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 6,
+      "other_spec_ids": [
+        "1d525017ed733693",
+        "69675154d87679ac"
+      ]
+    },
+    {
+      "repo_name": "carverauto/serviceradar",
+      "pr_number": 2866,
+      "spec_id": "8d4cca2af944ef28",
+      "spec_path": "openspec/changes/archive/2026-02-20-add-srql-cagg-time-routing/specs/srql/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 9,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "pr_number": 214,
+      "spec_id": "4a738168bb717b4e",
+      "spec_path": "openspec/changes/archive/2026-07-02-add-video-transcription-package/specs/video-transcription/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": [
+        "259a650cc8d4a874"
+      ]
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "pr_number": 78,
+      "spec_id": "9738ee1a09f91f94",
+      "spec_path": "openspec/changes/archive/2026-05-17-fix-diagnostics-active-document-switch/specs/cosmos-diagnostics-pipeline/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 5,
+      "other_spec_ids": [
+        "e283304284c5f7fa"
+      ]
+    },
+    {
+      "repo_name": "BlackBeltTechnology/pi-agent-dashboard",
+      "pr_number": 208,
+      "spec_id": "624a861dbd1283cc",
+      "spec_path": "openspec/changes/archive/2026-06-30-fix-parallel-e2e-docker-collisions/specs/docker-test-harness/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 4,
+      "other_spec_ids": [
+        "d9f99edf072eb379",
+        "f94c644a07707db3",
+        "5a0cfad177162db7"
+      ]
+    },
+    {
+      "repo_name": "updevru/finam-terminal",
+      "pr_number": 1,
+      "spec_id": "53a4909356aab67c",
+      "spec_path": "conductor/archive/close_position_20260111/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 11,
+      "other_spec_ids": [
+        "4e4a031d4b34bb15",
+        "9656ef07c383966e",
+        "1697dc74ec2533e1",
+        "40285c7c73801faf",
+        "26ac295200ab9c4c",
+        "0273644ca8c1f210",
+        "749aa9d3868cfb6a",
+        "b32456ad766afbcb",
+        "ce9b9a0f05601810",
+        "280f67ba1738f14c",
+        "b8a34a90602d0681"
+      ]
+    },
+    {
+      "repo_name": "tencentcloudstack/terraform-provider-tencentcloud",
+      "pr_number": 4116,
+      "spec_id": "21cb19ea968c1733",
+      "spec_path": "openspec/changes/archive/2026-05-06-add-vod-aigc-api-token-resource/specs/vod-aigc-api-token/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "carverauto/serviceradar",
+      "pr_number": 2489,
+      "spec_id": "89659df92f430ef4",
+      "spec_path": "openspec/changes/archive/2026-01-24-add-interface-ui-improvements/specs/build-web-ui/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 22,
+      "other_spec_ids": [
+        "e81728476ac62f61",
+        "a73c236c963d3d91",
+        "f620e313c74b2ce9",
+        "fc5636430ba448b0",
+        "58ae6f4c5486399f",
+        "c7a7fd5d3b036504",
+        "b868d4d0987cf9f8",
+        "fd195b9113d448e4",
+        "08a0f56bf54cf5f4",
+        "4766a0430eed61c9",
+        "e53eadc8539599e7",
+        "064158612a17365a",
+        "a77883924ef5df11",
+        "d5f1f18f8da449a5",
+        "16f790848fad1b7e",
+        "1eb6923b6385a608",
+        "4ac6ea5b14446bb6",
+        "669df79b1b0d2a5b",
+        "340498d8f79244ae",
+        "31a509af4b49953d",
+        "b66c7e2619ef9709",
+        "d0e2c33cdd0601b3",
+        "0a5e339c041ad2dd"
+      ]
+    },
+    {
+      "repo_name": "raphaeltm/simple-agent-manager",
+      "pr_number": 1468,
+      "spec_id": "b62869bae701543f",
+      "spec_path": "specs/032-tdf-2-orchestration-engine/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 3,
+      "other_spec_ids": [
+        "99209ff061171e56"
+      ]
+    },
+    {
+      "repo_name": "Kulitorum/Decenza",
+      "pr_number": 1101,
+      "spec_id": "b6d6eec64fce07c3",
+      "spec_path": "openspec/changes/archive/2026-05-13-upgrade-qt-6-11-1/specs/build-config/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": [
+        "e7ead2a31b826e79",
+        "de6cc7bbc64defc8",
+        "ff088f229135b559",
+        "7d5762bd3b4ff05f"
+      ]
+    },
+    {
+      "repo_name": "kniwase/WebComPy",
+      "pr_number": 129,
+      "spec_id": "f6a7bc2bc1a72909",
+      "spec_path": "openspec/changes/archive/2026-05-01-feat-wasm-local-serving/specs/app-config/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 10,
+      "other_spec_ids": [
+        "2bffedf5dc2cde82",
+        "65c1ab65adbf7b43"
+      ]
+    },
+    {
+      "repo_name": "UseJunior/safe-docx",
+      "pr_number": 18,
+      "spec_id": "6c166f99c03b3886",
+      "spec_path": "openspec/changes/archive/2026-02-11-update-safe-docx-save-defaults-and-stable-node-ids/specs/mcp-server/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 23,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "clay-good/OpenLore",
+      "pr_number": 155,
+      "spec_id": "7602b87190466c48",
+      "spec_path": "openspec/changes/archive/add-synthesized-dynamic-dispatch-edges/specs/analyzer/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": false,
+      "n_labels_metadata": 9,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "Myriad-Dreamin/cosmo",
+      "pr_number": 111,
+      "spec_id": "6d0b527f4f68d80c",
+      "spec_path": "openspec/changes/archive/2026-06-07-add-cosmo-eval-pch-function-compile-poc/specs/cosmo-eval/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 5,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "FBakkensen/al-build-tools",
+      "pr_number": 4,
+      "spec_id": "045b14df3029f6b8",
+      "spec_path": "specs/001-feature-plan/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 2,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "modu-ai/moai-adk",
+      "pr_number": 1048,
+      "spec_id": "d15367fbe93a2fa7",
+      "spec_path": ".moai/specs/SPEC-V3R6-UPDATE-NAMESPACE-PROTECT-001/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 3,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "daemonicai/dmon-core",
+      "pr_number": 4,
+      "spec_id": "83e9ca6d6d6b0339",
+      "spec_path": "openspec/changes/archive/2026-05-27-config-driven-extensions/specs/extension-model/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": false,
+      "n_labels_metadata": 11,
+      "other_spec_ids": [
+        "57b01ff3dd6f7d21",
+        "67670a12422a578d"
+      ]
+    },
+    {
+      "repo_name": "flutter/cocoon",
+      "pr_number": 4983,
+      "spec_id": "aec179b426097b8d",
+      "spec_path": "conductor/archive/rerun_failed_ui_20260309/spec.md",
+      "stratum": "pre_existing_change_spec",
+      "direct_link": true,
+      "n_labels_metadata": 3,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "MrPowers/chispa",
+      "pr_number": 172,
+      "spec_id": "e231869b7b929c24",
+      "spec_path": "openspec/changes/archive/2026-03-09-fix-160-ignore-rows-order-struct/specs/ignore-row-order-struct/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 2,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "Kulitorum/Decenza",
+      "pr_number": 1372,
+      "spec_id": "62bcd1c208bbbea4",
+      "spec_path": "openspec/changes/archive/2026-06-21-improve-layout-editor-usability/specs/layout-editor-reordering/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 4,
+      "other_spec_ids": [
+        "5d4b133dda0121bd",
+        "5fb91798062eb1d2",
+        "3216e57f21fb9e13",
+        "ad6e4f19054f4903",
+        "53f7df149ac65472"
+      ]
+    },
+    {
+      "repo_name": "kiaquila/unicorn-hub",
+      "pr_number": 6,
+      "spec_id": "f3e5eef5a3751cc7",
+      "spec_path": "specs/005-flutter-profile-ci-compat/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 5,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "victorGPT/vibeusage",
+      "pr_number": 126,
+      "spec_id": "295c88afea129277",
+      "spec_path": "openspec/changes/2026-04-03-fix-dashboard-hosted-auth-restore/specs/vibeusage-tracker/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 7,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "halo-dev/halo",
+      "pr_number": 10129,
+      "spec_id": "df3c7b7d15ccf823",
+      "spec_path": "openspec/changes/provide-page-layout-contract/specs/page-layout-contract/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 7,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "rustyrazorblade/easy-db-lab",
+      "pr_number": 674,
+      "spec_id": "b256f9776e074410",
+      "spec_path": "openspec/changes/archive/2026-06-03-add-postgres/specs/postgres/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 23,
+      "other_spec_ids": [
+        "1c09650f7b98ae42"
+      ]
+    },
+    {
+      "repo_name": "mckinsey/agents-at-scale-marketplace",
+      "pr_number": 192,
+      "spec_id": "7ae4a89fdf20c87f",
+      "spec_path": "openspec/changes/archive/2026-04-08-claude-agent-sdk-scheduler/specs/sandbox-session-management/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": [
+        "8f350c40a938e2e5",
+        "316309c23d3c9586",
+        "5742a45e197e6ae8",
+        "3ee397ea3e5d1189",
+        "a433b17ad051794d",
+        "810457c162d7d859",
+        "6fe70d169fa58427",
+        "c702948792770bb8",
+        "132ffaa1306387e3",
+        "669140e72623a598",
+        "9f6ac13e107fae24",
+        "ed9729cd978adff9",
+        "875d53f035838e0e",
+        "3d57a2c5034f7073",
+        "0287a8c7874e37d0"
+      ]
+    },
+    {
+      "repo_name": "epam/ai-dial-admin-frontend",
+      "pr_number": 2635,
+      "spec_id": "40726ebc2e251013",
+      "spec_path": "openspec/changes/archive/2026-03-19-add-mcp-dashboard/specs/mcp-dashboard-view/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 16,
+      "other_spec_ids": [
+        "4631d69f24c71a2a"
+      ]
+    },
+    {
+      "repo_name": "hugr-lab/mssql-extension",
+      "pr_number": 6,
+      "spec_id": "30eee1cbc189aefb",
+      "spec_path": "specs/006-split-tls-build/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 16,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "davidmatousek/tachi",
+      "pr_number": 339,
+      "spec_id": "81ec799fa4ef13b2",
+      "spec_path": "specs/333-citation-url-remediation/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 3,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "atilladeniz/Kubeli",
+      "pr_number": 122,
+      "spec_id": "2f12652f893a7fd8",
+      "spec_path": "openspec/changes/refactor-tauri-command-client-modules/specs/architecture/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "tmck-code/yet-another-statusline",
+      "pr_number": 67,
+      "spec_id": "be816a8c2a8fae83",
+      "spec_path": "openspec/changes/archive/2026-06-08-subagent-activity-snippet/specs/subagent-row-layout/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 5,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "alkem-io/client-web",
+      "pr_number": 9227,
+      "spec_id": "dfc91e953a8867f4",
+      "spec_path": "specs/012-user-me-route/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 13,
+      "other_spec_ids": [
+        "3de410acda58564e",
+        "9b76b034a2054417",
+        "b228357d41c63c77",
+        "4b0867e5f6c9088f",
+        "640dde434605a6d2",
+        "a8ee55a13f105d60",
+        "c3799895598e1a57",
+        "b14da75122ddab5b",
+        "e593a566906b4bac"
+      ]
+    },
+    {
+      "repo_name": "S2thend/cursor-history",
+      "pr_number": 6,
+      "spec_id": "1cbc887fede2b40d",
+      "spec_path": "specs/005-fix-migration-paths/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 5,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "tencentcloudstack/terraform-provider-tencentcloud",
+      "pr_number": 4204,
+      "spec_id": "8251a02cc56a01d3",
+      "spec_path": "openspec/changes/add-cls-open-service-operation/specs/cls-open-service-operation/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "gitstore-dev/GitStore",
+      "pr_number": 138,
+      "spec_id": "7ceee982269033bb",
+      "spec_path": "specs/006-api-datastore-abstraction/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 24,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "gmeligio/flutter-docker-image",
+      "pr_number": 503,
+      "spec_id": "c9bfe7a94b64cc7f",
+      "spec_path": "openspec/changes/archive/2026-06-20-readme-platform-tool-lists/specs/flutter-version-update/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": true,
+      "n_labels_metadata": 1,
+      "other_spec_ids": [
+        "1fc24a6bf3aa6e31",
+        "9498d2f7cc9a92d9",
+        "87e09d7617eb174a"
+      ]
+    },
+    {
+      "repo_name": "hugr-lab/mssql-extension",
+      "pr_number": 8,
+      "spec_id": "ae736758d42a0724",
+      "spec_path": "specs/008-catalog-ddl-statistics/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 20,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "sett4/chissu-pam",
+      "pr_number": 16,
+      "spec_id": "45324bbf889c9143",
+      "spec_path": "openspec/changes/archive/2025-11-29-refactor-shared-install-assets/specs/installer-scripts/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 1,
+      "other_spec_ids": [
+        "6a4ce0c433c8fa28",
+        "dc982386c83979ce"
+      ]
+    },
+    {
+      "repo_name": "kusari-oss/darnit",
+      "pr_number": 285,
+      "spec_id": "add9474c521824a5",
+      "spec_path": "specs/014-cobra-threat-model/spec.md",
+      "stratum": "added_in_pr",
+      "direct_link": false,
+      "n_labels_metadata": 12,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "theoden8/webspace_app",
+      "pr_number": 186,
+      "spec_id": "8cd738e6c42f0531",
+      "spec_path": "openspec/specs/per-site-cookie-isolation/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 3,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "netclaw-dev/netclaw",
+      "pr_number": 1044,
+      "spec_id": "f596e115af6710eb",
+      "spec_path": "openspec/specs/tool-approval-gates/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 7,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "epam/ai-dial-admin-frontend",
+      "pr_number": 3431,
+      "spec_id": "f77b8b1b36cf7a6b",
+      "spec_path": "openspec/specs/usage-log-pagination/spec.md",
+      "stratum": "living_spec",
+      "direct_link": true,
+      "n_labels_metadata": 8,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "codeready-toolchain/claw-operator",
+      "pr_number": 40,
+      "spec_id": "4b026de3597697e2",
+      "spec_path": "openspec/specs/gateway-token-secret/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 4,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "strelov1/freehire",
+      "pr_number": 350,
+      "spec_id": "eff5b059d7f4824d",
+      "spec_path": "openspec/specs/web-ssr-seo/spec.md",
+      "stratum": "living_spec",
+      "direct_link": true,
+      "n_labels_metadata": 10,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "theoden8/webspace_app",
+      "pr_number": 404,
+      "spec_id": "d2608d99cbfb97f4",
+      "spec_path": "openspec/specs/always-open-home/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 1,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "Fission-AI/OpenSpec",
+      "pr_number": 301,
+      "spec_id": "709d98964a908547",
+      "spec_path": "openspec/specs/cli-update/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 1,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "yazelin/ching-tech-os",
+      "pr_number": 7,
+      "spec_id": "4dd27bd9e45a3046",
+      "spec_path": "openspec/specs/line-bot/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 2,
+      "other_spec_ids": []
+    },
+    {
+      "repo_name": "Flopsstuff/ksef-client-ts",
+      "pr_number": 4,
+      "spec_id": "fa6ff64a0d5e07f6",
+      "spec_path": "openspec/specs/cli-invoice/spec.md",
+      "stratum": "living_spec",
+      "direct_link": true,
+      "n_labels_metadata": 30,
+      "other_spec_ids": [
+        "544e2050d8b02cbd",
+        "41c50485f886cdf5",
+        "3cba06313c84ad57"
+      ]
+    },
+    {
+      "repo_name": "skzv/ccmux",
+      "pr_number": 118,
+      "spec_id": "1cba7eab37d98d3c",
+      "spec_path": "openspec/specs/tui-design-system/spec.md",
+      "stratum": "living_spec",
+      "direct_link": false,
+      "n_labels_metadata": 11,
+      "other_spec_ids": []
+    }
+  ]
+}

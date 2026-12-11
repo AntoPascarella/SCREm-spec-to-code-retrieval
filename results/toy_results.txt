@@ -1,0 +1,5 @@
+Evaluated 5 specifications from toy_data.json
+MRR = 0.3833
+Recall@1 = 0.2000
+Recall@5 = 0.6000
+Recall@10 = 0.6000

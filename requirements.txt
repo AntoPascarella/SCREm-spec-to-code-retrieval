@@ -1,0 +1,11 @@
+# Pinned for reproducibility of the dataset pipeline and pilot baselines.
+# transformers must stay < 5: jinaai/jina-embeddings-v2-small-en's custom
+# model code imports transformers.onnx, which transformers 5 removed.
+numpy==2.4.6
+pandas==3.0.6
+pyarrow==25.0.1
+tokenizers==0.20.3
+huggingface_hub==0.36.2
+torch==2.14.1
+transformers==4.46.3
+sentence-transformers==3.3.1
